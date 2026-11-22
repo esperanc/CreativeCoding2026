@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>De costas</title>
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime:wght@400;700&family=VT323&display=swap" rel="stylesheet" />
+    <style>
+      html, body { margin: 0; padding: 0; overflow: hidden; background: #07070a; }
+      canvas { display: block; touch-action: none; }
+      .dica { position: fixed; z-index: 2; pointer-events: none; font-family: Georgia, serif; }
+      .dica { bottom: 16px; left: 50%; transform: translateX(-50%); font-size: 12px; letter-spacing: 0.18em; white-space: nowrap; }
+      .orient { position: fixed; z-index: 2; left: 50%; bottom: 40px; transform: translateX(-50%); pointer-events: none;
+        font-family: Georgia, serif; font-size: 13px; letter-spacing: 0.12em; color: #f4ecd2; white-space: nowrap; }
+      .orient span { margin: 0 12px; }
+      .passo { position: fixed; z-index: 2; left: 50%; bottom: 66px; transform: translateX(-50%); pointer-events: none;
+        font-family: Georgia, serif; font-size: 14px; letter-spacing: 0.08em; color: #ffd27a; white-space: nowrap; text-shadow: 0 0 6px #000; }
+      .mapa { position: fixed; z-index: 2; top: 14px; right: 14px; border: 1px solid rgba(255,255,255,0.15); border-radius: 3px; pointer-events: none; }
+
+      /* ---- telas: menu, opções, como jogar, pausa, saída ---- */
+      .telas { position: fixed; inset: 0; z-index: 5; display: none; align-items: center; justify-content: center;
+        background: radial-gradient(ellipse at center, rgba(28,24,12,0.55), rgba(6,5,3,0.9));
+        backdrop-filter: blur(3px); font-family: 'Courier Prime', 'Courier New', monospace; color: #efe4bf; }
+      .telas.aberto { display: flex; animation: surge .35s ease-out; }
+      .telas.claro { background: radial-gradient(ellipse at center, rgba(255,252,238,0.92), rgba(236,226,190,0.95)); color: #2b2410; }
+      .telas.claro h1 { color: #2b2410; text-shadow: 0 0 22px rgba(255,255,255,.9); animation: none; }
+      .telas.claro .numeros b, .telas.claro .proximo b { color: #2b2410; }
+      .telas.claro .proximo { border-color: rgba(43,36,16,.35); }
+      .telas.claro .bt { color: #2b2410; border-color: rgba(43,36,16,.35); background: rgba(43,36,16,.04); }
+      .telas.claro .bt:hover { background: rgba(43,36,16,.12); color: #000; }
+      .telas.claro .bt.principal { background: #2b2410; color: #fff3c4; border-color: #2b2410; }
+      .telas.claro .bt.principal:hover { background: #4a3d18; color: #fff; }
+      @keyframes surge { from { opacity: 0; } to { opacity: 1; } }
+      .painel { display: none; flex-direction: column; align-items: center; text-align: center; max-width: 560px; padding: 24px; }
+      .painel.aberto { display: flex; }
+      .painel h1 { font-family: 'Special Elite', 'Courier New', monospace; font-weight: normal; font-size: clamp(44px, 9vw, 84px);
+        letter-spacing: .08em; margin: 4px 0 6px; color: #f6e7a6; text-shadow: 0 0 18px rgba(255,220,120,.35);
+        animation: tremula 7s infinite; }
+      .painel h2 { font-family: 'Special Elite', 'Courier New', monospace; font-weight: normal; font-size: 30px; letter-spacing: .12em; margin: 0 0 16px; color: #f6e7a6; }
+      @keyframes tremula { 0%, 91%, 93%, 96%, 100% { opacity: 1; } 92%, 95% { opacity: .55; } }
+      .sobre { font-size: 12px; letter-spacing: .35em; text-transform: uppercase; opacity: .55; }
+      .lema { font-size: 15px; opacity: .8; margin: 0 0 26px; }
+      .lista { display: flex; flex-direction: column; gap: 8px; min-width: 300px; margin-top: 6px; }
+      .bt { font: inherit; font-size: 16px; letter-spacing: .06em; color: #efe4bf; background: rgba(255,240,190,.06);
+        border: 1px solid rgba(239,228,191,.28); padding: 10px 18px; cursor: pointer; border-radius: 2px; transition: background .15s, color .15s; }
+      .bt:hover, .bt:focus-visible { background: rgba(255,233,160,.18); color: #fff6d6; outline: none; }
+      .bt.principal { background: #e9d58a; color: #1d1806; border-color: #e9d58a; font-weight: 700; }
+      .bt.principal:hover { background: #fff0b0; color: #1d1806; }
+      .bt.discreto { border-color: transparent; background: none; opacity: .6; }
+      .rodape { position: fixed; bottom: 14px; left: 0; right: 0; font-size: 11px; letter-spacing: .15em; opacity: .4; }
+      .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; width: min(520px, 86vw); margin-bottom: 14px; }
+      .bt.nivel b { display: block; font-size: 26px; font-family: 'Special Elite', monospace; font-weight: normal; }
+      .bt.nivel small { font-size: 11px; opacity: .7; white-space: nowrap; }
+      .texto { text-align: left; font-size: 14px; line-height: 1.5; }
+      .texto table { border-collapse: collapse; margin: 10px 0; width: 100%; }
+      .texto td { padding: 4px 8px; border-bottom: 1px solid rgba(239,228,191,.12); }
+      .texto td:first-child { color: #f6e7a6; white-space: nowrap; }
+      .texto .nota { opacity: .65; font-size: 13px; }
+      .linha { display: flex; justify-content: space-between; align-items: center; gap: 24px; width: min(460px, 86vw);
+        padding: 8px 0; border-bottom: 1px solid rgba(239,228,191,.12); font-size: 15px; text-align: left; }
+      .faixa { display: flex; align-items: center; gap: 10px; }
+      .faixa em { font-style: normal; min-width: 44px; text-align: right; opacity: .8; }
+      .linha input[type=range] { accent-color: #e9d58a; width: 150px; }
+      .linha input[type=checkbox] { accent-color: #e9d58a; width: 18px; height: 18px; }
+      .linha select { font: inherit; background: #1d1a10; color: #efe4bf; border: 1px solid rgba(239,228,191,.3); padding: 3px 6px; }
+      .resumo { font-size: 14px; opacity: .75; margin-bottom: 22px; }
+      .numeros { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px 18px; margin: 10px 0 14px; }
+      .numeros b { display: block; font-family: 'Special Elite', monospace; font-weight: normal; font-size: 30px; color: #fff3c4; }
+      .numeros span { font-size: 11px; letter-spacing: .1em; opacity: .7; }
+      .proximo { display: flex; flex-direction: column; gap: 2px; padding: 12px 22px; margin-bottom: 18px;
+        border: 1px dashed rgba(239,228,191,.35); }
+      .proximo span { font-size: 11px; letter-spacing: .25em; text-transform: uppercase; opacity: .6; }
+      .proximo b { font-size: 20px; color: #fff3c4; }
+      .proximo em { font-size: 13px; opacity: .8; }
+      /* o cartão de abertura de cada nível */
+      .cartao { position: fixed; z-index: 4; left: 50%; top: 38%; transform: translate(-50%, -50%); pointer-events: none;
+        text-align: center; color: #f6ecc8; opacity: 0; text-shadow: 0 0 14px #000, 0 0 4px #000; font-family: 'Courier Prime', monospace; }
+      .cartao b { display: block; font-family: 'Special Elite', monospace; font-weight: normal; font-size: 46px; letter-spacing: .12em; }
+      .cartao span { font-size: 15px; letter-spacing: .08em; }
+      /* a legenda de filmadora (fita VHS) */
+      .vhs { position: fixed; inset: 0; z-index: 2; pointer-events: none; display: none; color: #f2f2f2; opacity: .85;
+        font-family: 'VT323', 'Courier New', monospace; font-size: clamp(20px, 2.6vw, 34px); line-height: 1.05; letter-spacing: .06em;
+        text-shadow: 2px 0 0 rgba(255,60,60,.45), -2px 0 0 rgba(60,160,255,.45), 0 0 6px rgba(0,0,0,.6); }
+      .vhs-play { position: absolute; left: 5%; top: 7%; }
+      .vhs-data { position: absolute; left: 5%; bottom: 13%; }
+      /* o clarão da saída */
+      .clarao { position: fixed; inset: 0; z-index: 4; pointer-events: none; background: #fffbea; opacity: 0; transition: opacity .7s ease-in; }
+      .clarao.aceso { opacity: .85; }
+    </style>
+  </head>
+  <body>
+    <!-- as texturas fotográficas, embutidas (funcionam aberto do disco); se faltar, o jogo usa as do código -->
+    <script src="assets/texturas.js"></script>
+    <script src="assets/sons.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>

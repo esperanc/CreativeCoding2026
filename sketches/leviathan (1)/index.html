@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leviathan Abissal - Projeto Final Etapa 2</title>
+  <link rel="stylesheet" type="text/css" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/p5@2.0.0/lib/p5.min.js"></script>
+</head>
+<body>
+  <main></main>
+
+  <aside id="hud" aria-live="polite">
+    <h1>Leviathan Abissal <small>Etapa 2</small></h1>
+    <dl>
+      <dt>Estado</dt><dd data-state>—</dd>
+      <dt>Modo</dt><dd data-mode>—</dd>
+      <dt>Presas</dt><dd data-eaten>0</dd>
+      <dt>FPS</dt><dd data-fps>—</dd>
+    </dl>
+    <ul class="keys">
+      <li><kbd>Arrastar</kbd> girar câmera · <kbd>Roda</kbd> zoom</li>
+      <li><kbd>Duplo clique</kbd>/<kbd>M</kbd> alterna isca ↔ autônomo</li>
+      <li><kbd>P</kbd> pausa · <kbd>R</kbd> recentra câmera</li>
+      <li><kbd>H</kbd> oculta painel · <kbd>S</kbd> salva thumbnail</li>
+    </ul>
+  </aside>
+  <div id="paused" class="hidden">PAUSADO</div>
+
+  <script src="src/config.js"></script>
+  <script src="src/util.js"></script>
+  <script src="src/meshes.js"></script>
+  <script src="src/boids.js"></script>
+  <script src="src/tentacle.js"></script>
+  <script src="src/leviathan.js"></script>
+  <script src="src/environment.js"></script>
+  <script src="src/camera.js"></script>
+  <script src="src/hud.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
