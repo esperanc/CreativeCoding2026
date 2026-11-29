@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Ecossistema Entrópico em Matriz 3D — WebGL2 / Transform Feedback</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #c2d6ec; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    #glcanvas { position: fixed; inset: 0; display: block; touch-action: none; cursor: grab; }
+    #glcanvas:active { cursor: grabbing; }
+
+    #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+               gap: 14px; background: radial-gradient(circle at 50% 40%, #1b2a3a, #070b10); color: #dbe7f3; z-index: 10; text-align: center; padding: 20px; }
+    #loading h1 { font-weight: 300; letter-spacing: .08em; font-size: clamp(18px, 3.2vw, 30px); margin: 0; }
+    #loading .track { width: min(420px, 80vw); height: 4px; background: rgba(255,255,255,.12); border-radius: 2px; overflow: hidden; }
+    #loadBar { height: 100%; width: 0; background: linear-gradient(90deg, #4fd1c5, #7aa7ff); transition: width .1s linear; }
+    #loadText { font-size: 12px; opacity: .75; font-variant-numeric: tabular-nums; }
+    .err { max-width: 90vw; color: #ffb4b4; font-size: 13px; text-align: left; }
+    .err pre { white-space: pre-wrap; max-height: 60vh; overflow: auto; font-size: 11px; }
+
+    #hud { position: fixed; left: 14px; bottom: 14px; z-index: 5; color: #f4f8fc; font-size: 12px; pointer-events: none;
+           background: rgba(10, 18, 28, .42); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+           border: 1px solid rgba(255,255,255,.12); border-radius: 10px; padding: 10px 12px; width: min(330px, calc(100vw - 28px)); box-sizing: border-box; }
+    #hudPhase { font-size: 13px; font-weight: 600; letter-spacing: .02em; }
+    #hud .track { height: 3px; background: rgba(255,255,255,.15); border-radius: 2px; margin: 7px 0; overflow: hidden; }
+    #hudBar { height: 100%; width: 0; background: #8fd3ff; }
+    #hudInfo { opacity: .8; font-variant-numeric: tabular-nums; }
+    #hud .btns { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; pointer-events: auto; }
+    #hud button { font: inherit; font-size: 11px; color: #f4f8fc; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2);
+                  border-radius: 6px; padding: 5px 8px; cursor: pointer; }
+    #hud button:hover { background: rgba(255,255,255,.2); }
+    #hud .help { margin-top: 6px; opacity: .6; font-size: 10.5px; line-height: 1.4; }
+  </style>
+</head>
+<body>
+  <canvas id="glcanvas"></canvas>
+
+  <div id="loading">
+    <h1>ECOSSISTEMA ENTRÓPICO</h1>
+    <div class="track"><div id="loadBar"></div></div>
+    <div id="loadText">Preparando…</div>
+  </div>
+
+  <div id="hud">
+    <div id="hudPhase">—</div>
+    <div class="track"><div id="hudBar"></div></div>
+    <div id="hudInfo"></div>
+    <div class="btns">
+      <button id="btnAuto">Câmera auto: ON</button>
+      <button id="btnPause">Pausar ciclo</button>
+      <button id="btnNext">Próxima fase ›</button>
+    </div>
+    <div class="help">Arraste para orbitar · scroll/pinça para zoom · teclas C, P, 1–4, H</div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js" crossorigin="anonymous"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07121b">
+  <title>O planeta entre visitas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/p5@2.2.3/lib/p5.min.js" defer></script>
+  <script src="sketch.js" defer></script>
+  <script src="intervalo.js" defer></script>
+  <script src="navegacao.js" defer></script>
+  <script src="mare.js" defer></script>
+  <script src="orbita.js" defer></script>
+  <script src="areia.js" defer></script>
+  <script src="jardim-contingencia.js" defer></script>
+</head>
+<body>
+  <main id="experiencia">
+    <div id="universo" aria-label="Pequeno planeta em três dimensões cercado por chuva e por uma constelação criada pelas ações do visitante. Arraste para girar."></div>
+
+    <header class="identidade">
+      <p class="etapa">PROJETO FINAL · III / O INTERVALO</p>
+      <h1>O planeta<br><em>entre visitas</em></h1>
+      <p class="convite">O que muda quando ninguém está olhando?</p>
+    </header>
+
+    <aside class="legenda" aria-label="Cores das memórias">
+      <p class="legenda-titulo"><span id="quantidade-memorias">0</span><span id="rotulo-memorias"> marcas entre céu e chão</span></p>
+      <ul>
+        <li><i class="visita"></i>visita · líquen</li>
+        <li><i class="observacao"></i>olhar · broto</li>
+        <li><i class="abertura"></i>abertura · raiz</li>
+        <li><i class="chuva"></i>chuva · veio</li>
+        <li><i style="background:#b99cf2"></i>viagem · sinal</li>
+        <li><i style="background:#ffad83"></i>travessia · dobra</li>
+        <li><i style="background:#f3cf76"></i>gota · flor de areia</li>
+      </ul>
+      <p id="pulso" class="pulso"></p>
+    </aside>
+
+    <section class="acoes" aria-label="Ações sobre o planeta">
+      <p id="orientacao-inicial" class="orientacao-inicial" hidden></p>
+      <div class="acoes-principais">
+        <button id="aproximar" type="button" disabled>Aproximar-se da rosa</button>
+        <button id="redoma" type="button" disabled>Abrir redoma</button>
+        <button id="chover" type="button" disabled>Deixar chover</button>
+        <button id="vista" type="button" disabled>Ver o planeta</button>
+      </div>
+      <p id="estado" role="status" aria-live="polite">O pequeno mundo está despertando…</p>
+      <nav class="destinos" aria-label="Atlas dos mundos">
+        <span class="rotulo-destinos">ATLAS · MUNDOS</span>
+        <button id="viajar" type="button" disabled>Viajar à Maré ↗</button>
+        <button id="ir-orbita" type="button" disabled>Órbita Partida ↗</button>
+        <button id="ir-areia" type="button" disabled>Areia que Escuta ↗</button>
+      </nav>
+      <div class="modos">
+        <button id="passeio" type="button" disabled>Percorrer o planeta</button>
+        <button id="intervalo" type="button" aria-pressed="false" disabled>Imaginar 48 h de ausência</button>
+        <button id="arquivo" type="button" aria-pressed="false" disabled>Revisitar uma memória</button>
+      </div>
+      <div class="leitura" id="rota" hidden>
+        <p id="parada" aria-live="polite"></p>
+        <button id="sair-rota" type="button">Sair do passeio</button>
+      </div>
+      <div id="leitura" class="leitura" hidden>
+        <button id="anterior" type="button" aria-label="Memória anterior">Anterior</button>
+        <p id="ficha" aria-live="polite"></p>
+        <button id="posterior" type="button" aria-label="Próxima memória">Próxima</button>
+      </div>
+    </section>
+
+    <p id="aviso-sessao" hidden role="status"></p>
+    <p id="aviso-render" hidden role="status">Modo alternativo 2D: o p5.js ou o WebGL está indisponível. Todas as ações e viagens continuam disponíveis.</p>
+    <footer>
+      <span>Henrique Kezen Vieira Hardman Leite</span>
+      <span>arraste para girar · toque numa estrela para ler sua história</span>
+      <button id="apagar" type="button" disabled>Recomeçar o planeta</button>
+    </footer>
+
+    <noscript>Ative JavaScript para visitar este pequeno mundo.</noscript>
+  </main>
+  <dialog id="oceano" aria-labelledby="titulo-mar">
+    <svg id="panorama" viewBox="0 0 1000 650" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Oceano, astronauta e nave de resgate"></svg>
+    <header><small>ATLAS DOS MUNDOS AUSENTES &nbsp; / &nbsp; 02</small><h2 id="titulo-mar">A Maré</h2></header>
+    <section class="radio"><small id="canal">BOIA DE ESCUTA</small><p id="mensagem-mar" aria-live="polite"></p><p id="distancia-mar" hidden></p>
+      <button id="partir-mar">Correr para a nave</button>
+      <div id="leme" hidden><button data-lado="-1" aria-label="Mover para a esquerda">←</button><span>Água clara é mais rápida.<br>Chegue ao centro para embarcar.</span><button data-lado="1" aria-label="Mover para a direita">→</button></div>
+      <button id="sair-mar" type="button">Abandonar viagem</button>
+    </section>
+    <button id="som-mar" aria-pressed="false">Som: desligado</button>
+  </dialog>
+  <dialog id="orbita" aria-labelledby="orb-titulo">
+    <header><small>ATLAS DOS MUNDOS AUSENTES　 /　 03</small><button id="orb-sair">Voltar ao Jardim</button></header>
+    <h2 id="orb-titulo">A Órbita Partida</h2>
+    <canvas id="orb-cena" aria-label="Dois bairros suspensos; a estação à esquerda e a janela da rosa à direita."></canvas>
+    <section><small id="orb-etapa"></small><p id="orb-msg" aria-live="polite"></p>
+    <div><button id="orb-esq" aria-label="Girar para a esquerda">←</button> <button id="orb-dir" aria-label="Girar para a direita">→</button> <button id="orb-cruzar">Atravessar</button></div></section>
+  </dialog>
+  <dialog id="areia" aria-labelledby="titulo-areia"><header><small>ATLAS DOS MUNDOS AUSENTES　/　04</small><button id="sair-areia">Voltar ao Jardim</button></header><h2 id="titulo-areia">A Areia que Escuta</h2><canvas id="deserto" aria-label="Dunas, pegadas e o rastro de uma criatura subterrânea"></canvas><section><small id="trecho"></small><p id="aviso-areia" role="status"></p><button id="passo">Dar um passo</button> <button id="atalho" hidden>Pela areia aberta</button> <button id="desvio" hidden>Pelas pedras</button></section></dialog>
+</body>
+</html>

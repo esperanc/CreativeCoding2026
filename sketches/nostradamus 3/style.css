@@ -1,0 +1,378 @@
+/* Tema Macintosh clássico: preto e branco envelhecido, fonte pixelada, janelas com sombra dura. */
+:root {
+  --preto: #1a1a1a;
+  --branco: #e8e4d8; /* branco envelhecido, tipo plástico de Mac antigo */
+  --cinza: #a8a8a8;
+  --fonte: 'Pixelify Sans', 'Geneva', 'Monaco', monospace; /* via Google Fonts (sem arquivos locais) */
+}
+
+html, body { margin: 0; overflow: hidden; background: #000; }
+canvas { display: block; }
+
+body {
+  font-family: var(--fonte);
+  font-size: 14px;
+  color: var(--preto);
+  -webkit-font-smoothing: none;
+}
+
+button { font: inherit; color: inherit; background: none; border: none; padding: 0; cursor: pointer; }
+svg { display: block; }
+
+/* ---- quais telas aparecem ---- */
+main, #barra-menu, #barra-ano, .janela-mac { display: none; }
+body[data-tela="app"] main, body[data-tela="app"] #barra-menu, body[data-tela="app"] #barra-ano { display: flex; }
+body[data-tela="app"] .janela-mac:not([hidden]) { display: block; }
+#tela-boot, #desktop { display: none; }
+body[data-tela="boot"] #tela-boot { display: flex; }
+body[data-tela="desktop"] #desktop { display: block; }
+body[data-tela="desktop"] .janela-desktop:not([hidden]) { display: block; z-index: 45; }
+
+/* ---- barras (desktop e app) ---- */
+.barra {
+  position: fixed;
+  left: 0; right: 0;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0 10px;
+  background: var(--branco);
+  border-bottom: 3px solid var(--preto);
+  white-space: nowrap;
+  z-index: 10; /* overflow visível: os menus descem para fora da barra */
+}
+#barra-desktop, #barra-menu { top: 0; }
+.logo-barra { margin-right: 12px; display: inline-flex; }
+.logo-barra svg { width: 20px; height: 20px; }
+.item-menu { padding: 3px 12px; line-height: 20px; }
+.item-menu:hover, .item-menu.ativo { background: var(--preto); color: var(--branco); }
+.espaco { flex: 1; }
+.relogio { padding: 0 6px 0 10px; min-width: 7ch; text-align: right; }
+#botao-som { padding: 2px 8px; }
+#botao-som:hover { background: var(--preto); color: var(--branco); }
+
+/* ---- 0. boot ---- */
+#tela-boot {
+  position: fixed; inset: 0;
+  background: #000;
+  align-items: center; justify-content: center;
+  flex-direction: column; gap: 28px;
+  z-index: 50;
+  cursor: pointer;
+}
+#tela-boot.ligado { background: #8c8c8c; }
+#tela-boot .caixa-mac {
+  display: none;
+  padding: 18px 22px;
+  background: var(--branco);
+  border: 3px solid var(--preto);
+  box-shadow: 4px 4px 0 var(--preto);
+}
+#tela-boot .caixa-mac svg { width: 96px; height: 96px; }
+#tela-boot.ligado .caixa-mac { display: block; }
+#tela-boot .caixa-bemvindo {
+  display: none;
+  padding: 10px 26px;
+  font-size: 22px;
+  background: var(--branco);
+  border: 3px solid var(--preto);
+  box-shadow: 4px 4px 0 var(--preto);
+}
+#tela-boot.bemvindo .caixa-bemvindo { display: block; }
+
+
+
+/* ---- 1. desktop ---- */
+#desktop {
+  position: fixed; inset: 0;
+  /* padrão pontilhado clássico (2×2) em data URI, sem arquivo externo */
+  background-color: #8c8c8c;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2' height='2'%3E%3Crect width='1' height='1' fill='%23555'/%3E%3Crect x='1' y='1' width='1' height='1' fill='%23555'/%3E%3C/svg%3E");
+  background-size: 4px 4px;
+  z-index: 40;
+}
+.icone-desktop {
+  position: absolute;
+  width: 96px;
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  cursor: pointer;
+  user-select: none;
+}
+.icone-desktop svg { width: 48px; height: auto; }
+.icone-desktop label {
+  padding: 1px 6px;
+  background: var(--branco);
+  border: 2px solid var(--preto);
+  font-size: 13px;
+  pointer-events: none;
+}
+.icone-desktop.selecionado label { background: var(--preto); color: var(--branco); }
+.icone-desktop.selecionado svg { filter: invert(1) hue-rotate(180deg); }
+.dica-desktop {
+  position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%);
+  margin: 0; padding: 3px 10px;
+  background: var(--branco); border: 2px solid var(--preto);
+  font-size: 13px;
+}
+
+/* ---- janela Mac ---- */
+.janela-mac {
+  position: fixed;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  min-width: 380px;
+  max-width: 520px;
+  font-size: 16px;
+  background: var(--branco);
+  border: 2px solid var(--preto);
+  box-shadow: 4px 4px 0 var(--preto);
+  z-index: 20;
+}
+.janela-mac .titulo {
+  position: relative;
+  height: 26px;
+  background: repeating-linear-gradient(0deg, var(--preto) 0 1px, var(--branco) 1px 3px);
+  border-bottom: 2px solid var(--preto);
+  text-align: center;
+}
+.janela-mac .titulo span {
+  display: inline-block;
+  background: var(--branco);
+  padding: 0 10px;
+  line-height: 26px;
+  font-weight: 600;
+}
+.janela-mac .fechar {
+  position: absolute;
+  left: 6px; top: 3px;
+  width: 20px; height: 20px;
+  line-height: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--fonte);
+  text-align: center;
+  background: var(--branco);
+  border: 2px solid var(--preto);
+  box-sizing: border-box;
+}
+.janela-mac .fechar:hover { background: var(--preto); color: var(--branco); }
+.janela-mac .conteudo { padding: 20px 24px; line-height: 1.6; }
+.janela-compostos .conteudo { padding: 14px 22px; }
+.janela-mac .conteudo p { margin: 0 0 10px; }
+
+/* ---- janela de compostos ---- */
+.janela-compostos {
+  /* sem largura fixa: ancora nas laterais da tela, limitada a 760px */
+  left: 50%;
+  width: calc(100vw - 48px);
+  max-width: 760px;
+  min-width: 0;
+  max-height: calc(100vh - 110px); /* respeita as barras de cima e de baixo */
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+.janela-compostos .explica { font-size: 13px; opacity: 0.8; margin-bottom: 18px; }
+.composto {
+  display: grid;
+  grid-template-columns: minmax(90px, 150px) minmax(0, 1fr) 64px;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 0 4px;
+  border-bottom: 1px dotted var(--preto);
+}
+.composto:last-of-type { border-bottom: none; }
+.composto .nome { font-weight: 600; font-size: 17px; }
+.composto .valor {
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.2;
+  padding: 4px 6px;
+  border: 2px solid var(--preto);
+  background: #fff;
+}
+.composto .valor small { display: block; font-size: 10px; opacity: 0.7; margin-top: 2px; }
+.trilho { position: relative; padding: 30px 0 8px; } /* espaço para o marcador 'hoje' acima do polegar */
+.trilho input[type=range] { width: 100%; display: block; margin: 0; }
+.marca-hoje {
+  position: absolute; top: 0;
+  transform: translateX(-50%);
+  font-size: 10px; letter-spacing: 0.5px;
+  text-align: center; white-space: nowrap;
+}
+.marca-hoje i { display: block; width: 0; height: 0; margin: 0 auto 1px; border: 4px solid transparent; border-top: 6px solid var(--preto); border-bottom: 0; }
+.rodape { display: flex; justify-content: flex-end; gap: 12px; margin-top: 8px; }
+.botao-mac.secundario { box-shadow: none; }
+.botao-mac {
+  padding: 4px 18px;
+  border: 2px solid var(--preto);
+  border-radius: 10px;
+  background: var(--branco);
+  box-shadow: 2px 2px 0 var(--preto);
+  font-weight: 600;
+}
+.botao-mac:active { transform: translate(2px, 2px); box-shadow: none; }
+.botao-mac:hover { background: var(--preto); color: var(--branco); }
+
+/* ---- barra de ano ---- */
+#barra-ano {
+  bottom: 0;
+  height: 32px;
+  gap: 12px;
+  padding: 0 14px;
+  border-bottom: none;
+  border-top: 3px solid var(--preto);
+}
+#barra-ano .rotulo { letter-spacing: 1px; }
+#ano-valor { min-width: 4ch; text-align: right; }
+
+input[type=range] {
+  flex: 1;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  background: var(--preto);
+  outline: none;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px; height: 16px;
+  background: var(--branco);
+  border: 2px solid var(--preto);
+  cursor: pointer;
+}
+input[type=range]::-moz-range-thumb {
+  width: 12px; height: 16px;
+  background: var(--branco);
+  border: 2px solid var(--preto);
+  border-radius: 0;
+  cursor: pointer;
+}
+
+/* ---- efeito Matrix (canvas 2D por cima do mundo, só durante o Aplicar) ---- */
+#matrix { position: fixed; inset: 0; pointer-events: none; z-index: 90; display: none; }
+
+/* ---- efeito de monitor antigo (CRT) em todas as telas ---- */
+#crt { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 100; }
+#crt::before {
+  /* scanlines + vinheta azulada */
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.22) 0 1px, transparent 1px 3px),
+    radial-gradient(ellipse at center, rgba(40, 70, 120, 0.06) 40%, rgba(0, 0, 25, 0.5) 100%);
+}
+#crt::after {
+  /* ruído azulado (SVG feTurbulence em data URI) tremendo.
+     inset pequeno (a tremida vai até 3 %) e sem mix-blend-mode: o blend obrigava o navegador
+     a recompor a tela inteira a cada passo da animação — em Chrome/Safari era o maior custo
+     de GPU fora do p5. Com opacidade normal o efeito fica igual a olho. */
+  content: '';
+  position: absolute; inset: -4%;
+  will-change: transform;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.55  0 0 0 0 0.65  0 0 0 0 1  0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.11;
+  animation: ruido 0.35s steps(4) infinite;
+}
+body[data-tela="boot"] #crt::after { opacity: 0.22; } /* no boot o ruído é mais forte */
+#tela-boot.ligado { background: #7c8894; } /* cinza puxado para o azul quando ligado */
+#tela-boot.ligado .caixa-mac, #tela-boot.bemvindo .caixa-bemvindo { animation: tremida 4s infinite; }
+@keyframes ruido {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(-3%, 2%); }
+  50% { transform: translate(2%, -3%); }
+  75% { transform: translate(-1%, -1%); }
+  100% { transform: translate(3%, 3%); }
+}
+@keyframes tremida {
+  0%, 96%, 100% { transform: translate(0, 0); opacity: 1; }
+  97% { transform: translate(1px, 0); opacity: 0.85; }
+  98% { transform: translate(-1px, 1px); opacity: 1; }
+}
+
+/* ---- janelas de texto (LEIA-ME, Disco Rígido, Lixeira) ---- */
+.conteudo.texto { font-size: 15px; max-height: calc(100vh - 140px); overflow-y: auto; }
+.conteudo.texto .explica { font-size: 13px; opacity: 0.8; }
+.conteudo.texto .rodape-texto { font-size: 12px; opacity: 0.75; margin-top: 16px; }
+.conteudo.centro { text-align: center; padding: 40px 24px; }
+#lista-fontes { margin: 0; padding: 0; list-style: none; }
+#lista-fontes li { padding: 6px 0; border-bottom: 1px dotted var(--preto); }
+#lista-fontes li:last-child { border-bottom: none; }
+#lista-fontes a { color: inherit; }
+#lista-fontes a:hover { background: var(--preto); color: var(--branco); }
+
+/* ---- janela Sobre os compostos ---- */
+.janela-sobre { width: calc(100vw - 48px); max-width: 720px; min-width: 0; max-height: calc(100vh - 110px); box-sizing: border-box; }
+.conteudo.sobre { display: flex; gap: 0; padding: 0; min-height: 320px; }
+#abas-sobre { display: flex; flex-direction: column; border-right: 2px solid var(--preto); min-width: 150px; }
+#abas-sobre button { text-align: left; padding: 8px 14px; border-bottom: 1px dotted var(--preto); font-size: 15px; }
+#abas-sobre button:hover { background: var(--preto); color: var(--branco); }
+#abas-sobre button.ativo { background: var(--preto); color: var(--branco); }
+#texto-sobre { flex: 1; padding: 16px 22px; font-size: 15px; line-height: 1.55; overflow-y: auto; max-height: calc(100vh - 160px); }
+#texto-sobre h3 { margin: 0 0 10px; font-size: 20px; }
+#texto-sobre h4 { margin: 12px 0 2px; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; opacity: 0.75; }
+#texto-sobre p { margin: 0 0 6px; }
+#texto-sobre .fonte { font-size: 12px; opacity: 0.75; }
+@media (max-width: 560px) {
+  .conteudo.sobre { flex-direction: column; }
+  #abas-sobre { flex-direction: row; flex-wrap: wrap; border-right: none; border-bottom: 2px solid var(--preto); }
+}
+
+/* ---- menus que descem (estilo Mac clássico: clique abre, clique fora fecha) ---- */
+.menu { position: relative; display: inline-block; }
+.menu-drop {
+  position: absolute; top: 100%; left: 0;
+  margin: 3px 0 0; padding: 4px 0;
+  list-style: none;
+  min-width: 190px;
+  background: var(--branco);
+  border: 2px solid var(--preto);
+  box-shadow: 3px 3px 0 var(--preto);
+  z-index: 30;
+}
+.menu-drop[hidden] { display: none; }
+.menu-drop li { margin: 0; }
+.menu-drop button { display: block; width: 100%; text-align: left; padding: 4px 14px 4px 26px; line-height: 20px; white-space: nowrap; }
+.menu-drop button:hover:not(:disabled) { background: var(--preto); color: var(--branco); }
+.menu-drop button:disabled { color: var(--cinza); cursor: default; }
+.menu-drop button.ligado::before { content: '✓'; position: absolute; margin-left: -18px; }
+.menu-drop .separador { height: 0; margin: 4px 0; border-top: 1px dotted var(--preto); }
+.menu-drop .rotulo-menu { padding: 2px 14px 2px 26px; font-size: 11px; letter-spacing: 1px; opacity: 0.7; text-transform: uppercase; }
+
+/* ---- versão sépia e efeito de monitor: alternáveis pelo menu ---- */
+/* Sépia é um filtro CSS nas camadas de cima (uma passada na GPU), nunca filter() do p5.
+   Vai em cada filho do body, não no body: filter cria "containing block" e quebraria
+   os position: fixed das janelas e barras. */
+body.sepia > :not(#crt):not(script):not(audio) { filter: sepia(0.85) contrast(1.05); }
+body.sem-crt #crt { display: none; }
+
+/* ---- desligado: tela preta, clique religa ---- */
+#tela-boot.desligado { background: #000; }
+#tela-boot.desligado::after {
+  content: 'clique para ligar';
+  color: #333;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+/* ---- quiz ---- */
+.janela-quiz { width: calc(100vw - 48px); max-width: 560px; min-width: 0; }
+.conteudo.quiz { padding: 18px 24px 22px; font-size: 15px; }
+.quiz .progresso { font-size: 12px; letter-spacing: 1px; opacity: 0.7; margin-bottom: 10px; }
+.quiz .pergunta { font-size: 18px; font-weight: 600; margin: 0 0 14px; line-height: 1.4; }
+.quiz .opcoes { display: flex; flex-direction: column; gap: 8px; }
+.quiz .opcoes button { text-align: left; padding: 8px 12px; border: 2px solid var(--preto); background: #fff; line-height: 1.35; }
+.quiz .opcoes button:hover { background: var(--preto); color: var(--branco); }
+.quiz .resultado { margin: 0 0 12px; }
+.quiz table { width: 100%; border-collapse: collapse; font-size: 14px; margin-bottom: 14px; }
+.quiz td { padding: 3px 0; border-bottom: 1px dotted var(--preto); }
+.quiz td.num { text-align: right; white-space: nowrap; }
+.quiz .melhor { color: #1f6b2a; } .quiz .pior { color: #8b1f1f; }
+.quiz .rodape { justify-content: space-between; }
+
+/* ---- modo imersivo: barras somem e voltam quando o mouse encosta na borda ---- */
+/* Só transform (compositor), nada de reflow: custa zero por frame. */
+/* A transição que vale é a do estado de destino: aparecer é rápido (0,1 s), sumir é calmo (0,3 s). */
+body[data-tela="app"] .barra { transition: transform 0.1s ease-out; }
+body.imersivo:not(.mostra-topo) #barra-menu { transform: translateY(-100%); transition-duration: 0.3s; }
+body.imersivo:not(.mostra-baixo) #barra-ano { transform: translateY(100%); transition-duration: 0.3s; }

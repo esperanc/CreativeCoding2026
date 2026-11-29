@@ -1,0 +1,5 @@
+p5.js 2.2.3, by the p5.js contributors and the Processing Foundation.
+The main HTML loads the released library from https://cdn.jsdelivr.net/npm/p5@2.2.3/lib/p5.min.js.
+License: GNU Lesser General Public License version 2.1 (p5-LICENSE.txt).
+Upstream source and corresponding release: https://github.com/processing/p5.js/tree/v2.2.3
+Release: https://github.com/processing/p5.js/releases/tag/v2.2.3

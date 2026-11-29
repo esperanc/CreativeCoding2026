@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biblioteca impossível — versão 3</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="graf" width="390" height="130" aria-label="Gráfico de segregação, pureza das faixas e monges retidos ao longo do tempo"></canvas>
+<canvas id="hst" width="260" height="220" aria-label="Laço de histerese: monges retidos em função do contágio, na subida e na descida"></canvas>
+<div id="ui">
+  <div id="st"></div>
+  <div id="met"></div>
+  <div id="dica">Arraste para girar. P: ortogonal ou perspectiva. R: ponto ideal. T: vizinhança pela tela. H: varredura de histerese. K: mostrar faixas. S: sombras. N: congelar o dia. M: som. E: exportar CSV. Hábito escuro sobe, hábito claro desce.</div>
+  <div class="grade">
+  <label class="ctl"><span>Revelar</span><input id="sl" type="range" min="0" max="100" value="0" aria-label="Revelar a construção"></label>
+  <label class="ctl"><span>Viés à direita</span><input id="vi" type="range" min="0" max="100" value="0" aria-label="Viés de manter a direita"></label>
+  <label class="ctl"><span>Feromônio</span><input id="fe" type="range" min="0" max="100" value="0" aria-label="Intensidade do feromônio"></label>
+  <label class="ctl"><span>Leitura</span><input id="le" type="range" min="0" max="100" value="0" aria-label="Probabilidade de parar para ler"></label>
+  <label class="ctl"><span>Contágio</span><input id="co" type="range" min="0" max="100" value="0" aria-label="Contágio da leitura: ver outros lendo aumenta a chance de parar"></label>
+  <label class="ctl"><span>Desgaste</span><input id="de" type="range" min="0" max="100" value="0" aria-label="Desgaste: cada leitura gasta o livro dourado, que depois renasce em outro bloco"></label>
+  <label class="ctl"><span>Migração</span><input id="mi" type="range" min="0" max="100" value="0" aria-label="Migração: chance de um monge atravessar a emenda para outra realidade"></label>
+  <label class="ctl"><span id="ta">az +0,0°</span><input id="ja" type="range" min="-30" max="30" value="0" aria-label="Ajuste fino do azimute ideal"></label>
+  <label class="ctl"><span id="te">el +0,0°</span><input id="je" type="range" min="-30" max="30" value="0" aria-label="Ajuste fino da elevação ideal"></label>
+  <div class="ctl"><button id="som" type="button">Som: desligado (M)</button></div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/p5@2.0.3/lib/p5.min.js"></script>
+<script src="sketch.js"></script>
+</body>
+</html>

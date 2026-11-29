@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leviathan Abissal - Projeto Final Etapa 3</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" type="text/css" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/p5@2.0.0/lib/p5.min.js"></script>
+</head>
+<body>
+  <main></main>
+
+  <aside id="hud" aria-live="polite">
+    <h1>Leviathan Abissal <small>Etapa 3</small></h1>
+    <dl>
+      <dt>Estado</dt><dd data-state>—</dd>
+      <dt>Modo</dt><dd data-mode>—</dd>
+      <dt>Presas</dt><dd data-eaten>0</dd>
+      <dt>Câmera</dt><dd data-camera>—</dd>
+      <dt>Som</dt><dd data-audio>—</dd>
+      <dt>FPS</dt><dd data-fps>—</dd>
+    </dl>
+    <ul class="keys">
+      <li><kbd>C</kbd> troca câmera: livre → dorsal → ROV</li>
+      <li><kbd>Arrastar</kbd> girar câmera · <kbd>Roda</kbd> zoom</li>
+      <li data-rov-keys class="hidden"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> pilotar · <kbd>Q</kbd>/<kbd>E</kbd> sobe/desce · <kbd>L</kbd> holofote</li>
+      <li><kbd>Duplo clique</kbd>/<kbd>M</kbd> alterna isca ↔ autônomo</li>
+      <li><kbd>N</kbd> som · <kbd>P</kbd> pausa · <kbd>R</kbd> recentra câmera</li>
+      <li><kbd>H</kbd> oculta painel · <kbd>T</kbd> salva thumbnail</li>
+    </ul>
+  </aside>
+  <div id="paused" class="hidden">PAUSADO</div>
+
+  <script src="config.js"></script>
+  <script src="util.js"></script>
+  <script src="meshes.js"></script>
+  <script src="boids.js"></script>
+  <script src="tentacle.js"></script>
+  <script src="leviathan.js"></script>
+  <script src="environment.js"></script>
+  <script src="shaders.js"></script>
+  <script src="camera.js"></script>
+  <script src="audio.js"></script>
+  <script src="hud.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>

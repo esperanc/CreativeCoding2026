@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nostradamus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/p5@2.2.3/lib/p5.js"></script>
+</head>
+<body data-tela="boot">
+  <main></main>
+
+  <!-- 0. Ligando o computador -->
+  <div id="tela-boot">
+    <div class="caixa-mac"><span data-icone="mac-feliz"></span></div>
+    <div class="caixa-bemvindo">Bem-vindo ao NOSTRADAMUS.</div>
+  </div>
+
+  <!-- 1. Desktop do Macintosh -->
+  <div id="desktop">
+    <header id="barra-desktop" class="barra">
+      <span class="logo-barra" data-icone="app"></span>
+      <div class="menu">
+        <button class="item-menu" data-dropdown>Arquivo</button>
+        <ul class="menu-drop" hidden>
+          <li><button data-acao="abrir-app">Abrir Nostradamus</button></li>
+          <li><button data-acao="abrir-quiz">Abrir Quiz</button></li>
+        <li><button data-acao="abrir-leiame">Abrir LEIA-ME</button></li>
+          <li class="separador"></li>
+          <li><button data-acao="desligar">Desligar</button></li>
+        </ul>
+      </div>
+      <div class="menu">
+        <button class="item-menu" data-dropdown>Editar</button>
+        <ul class="menu-drop" hidden>
+          <li><button disabled>Desfazer</button></li>
+          <li class="separador"></li>
+          <li><button disabled>Recortar</button></li>
+          <li><button disabled>Copiar</button></li>
+          <li><button disabled>Colar</button></li>
+          <li class="separador"></li>
+          <li><button data-acao="sepia" data-alterna="sepia">Versão sépia</button></li>
+        </ul>
+      </div>
+      <div class="menu">
+        <button class="item-menu" data-dropdown>Visualizar</button>
+        <ul class="menu-drop" hidden>
+          <li><button data-acao="crt" data-alterna="crt">Efeito de monitor</button></li>
+          <li><button data-acao="tela-cheia" data-alterna="tela-cheia">Tela cheia</button></li>
+        </ul>
+      </div>
+      <div class="menu">
+        <button class="item-menu" data-dropdown>Especial</button>
+        <ul class="menu-drop" hidden>
+          <li><button data-acao="esvaziar-lixeira">Esvaziar Lixeira</button></li>
+          <li class="separador"></li>
+          <li><button data-acao="reiniciar-mac">Reiniciar</button></li>
+          <li><button data-acao="desligar">Desligar</button></li>
+        </ul>
+      </div>
+      <span class="espaco"></span>
+      <span class="relogio"></span>
+    </header>
+
+    <div class="icone-desktop" data-abre="janela-disco" style="right: 24px; top: 48px;">
+      <span data-icone="disco"></span><label>Disco Rígido</label>
+    </div>
+    <div class="icone-desktop" data-abre="app" style="left: 40px; top: 60px;">
+      <span data-icone="app"></span><label>Nostradamus</label>
+    </div>
+    <div class="icone-desktop" data-abre="janela-quiz" style="left: 40px; top: 170px;">
+      <span data-icone="quiz"></span><label>Quiz</label>
+    </div>
+    <div class="icone-desktop" data-abre="janela-leiame" style="left: 40px; top: 280px;">
+      <span data-icone="doc"></span><label>LEIA-ME</label>
+    </div>
+    <div class="icone-desktop" data-abre="janela-lixeira" style="right: 24px; bottom: 24px;">
+      <span data-icone="lixeira"></span><label>Lixeira</label>
+    </div>
+    <p class="dica-desktop">clique duas vezes em Nostradamus para abrir</p>
+
+    <div class="janela-mac janela-desktop" id="janela-leiame" hidden>
+      <div class="titulo"><button class="fechar" aria-label="Fechar">X</button><span>LEIA-ME</span></div>
+      <div class="conteudo texto">
+        <p><b>NOSTRADAMUS</b> — dados moldam o mundo.</p>
+        <p>Um planeta pequeno, sete compostos poluentes e uma barra de ano. Você escolhe quanto de cada um o mundo vai ter e vê o planeta mudar: o gelo derreter, o mar subir, a floresta ficar cinza, os bichos sumirem. E, baixando as barras, vê o planeta se recuperar.</p>
+        <p>Os números nas barras são reais: 0 % é o planeta antes da indústria, 100 % é o pior cenário previsto para 2100, e a marca <i>hoje</i> é onde estamos. Fontes no Disco Rígido.</p>
+        <p><b>Como mexer</b><br />Arraste para girar · role para aproximar · <b>Compostos</b> para ajustar e Aplicar · barra de ano embaixo · <b>Mundo</b> reinicia.</p>
+        <p class="rodape-texto">Trabalho de Programação Criativa · Laura Meira · 2026<br />Feito em p5.js, sem imagens: tudo é desenhado no código.</p>
+      </div>
+    </div>
+
+    <div class="janela-mac janela-desktop" id="janela-disco" hidden>
+      <div class="titulo"><button class="fechar" aria-label="Fechar">X</button><span>Disco Rígido</span></div>
+      <div class="conteudo texto">
+        <p class="explica">Fontes dos dados usados nas barras</p>
+        <ul id="lista-fontes"></ul>
+      </div>
+    </div>
+
+    <!-- Quiz: telas geradas por interface.js a partir de QUIZ -->
+    <div class="janela-mac janela-desktop janela-quiz" id="janela-quiz" hidden>
+      <div class="titulo"><button class="fechar" aria-label="Fechar">X</button><span>Qual é o seu mundo?</span></div>
+      <div class="conteudo quiz" id="quiz-conteudo"></div>
+    </div>
+
+    <div class="janela-mac janela-desktop" id="janela-lixeira" hidden>
+      <div class="titulo"><button class="fechar" aria-label="Fechar">X</button><span>Lixeira</span></div>
+      <div class="conteudo texto centro">
+        <p>A Lixeira está vazia.</p>
+        <p class="explica">0 itens · 0 K no disco</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. O app: barra de menu do Nostradamus -->
+  <header id="barra-menu" class="barra">
+    <span class="logo-barra" data-icone="app"></span>
+    <button class="item-menu" data-menu="compostos">Compostos</button>
+    <button class="item-menu" data-menu="sobre">Sobre os compostos</button>
+    <div class="menu">
+      <button class="item-menu" data-dropdown>Mundo</button>
+      <ul class="menu-drop" hidden>
+        <li><button data-acao="reiniciar">Reiniciar</button></li>
+        <li class="separador"></li>
+        <li class="rotulo-menu">Cenários</li>
+        <!-- um botão por cenário, gerado por interface.js a partir de CENARIOS -->
+        <li id="lista-cenarios"></li>
+      </ul>
+    </div>
+    <div class="menu">
+      <button class="item-menu" data-dropdown>Visualizar</button>
+      <ul class="menu-drop" hidden>
+        <li><button data-acao="girar" data-alterna="girar">Girar sozinho</button></li>
+        <li><button data-acao="imersivo" data-alterna="imersivo">Esconder barras</button></li>
+        <li class="separador"></li>
+        <li><button data-acao="sepia" data-alterna="sepia">Versão sépia</button></li>
+        <li><button data-acao="crt" data-alterna="crt">Efeito de monitor</button></li>
+        <li><button data-acao="tela-cheia" data-alterna="tela-cheia">Tela cheia</button></li>
+      </ul>
+    </div>
+    <button class="item-menu" data-menu="ajuda">Ajuda</button>
+    <span class="espaco"></span>
+    <button id="botao-som" title="Música">♪ som off</button>
+    <button class="item-menu" data-menu="sair">Sair</button>
+    <span class="relogio"></span>
+  </header>
+
+  <div class="janela-mac" id="janela-ajuda" hidden>
+    <div class="titulo">
+      <button class="fechar" aria-label="Fechar">X</button>
+      <span>Ajuda</span>
+    </div>
+    <div class="conteudo">
+      <p>Arraste para girar o planeta.</p>
+      <p>Role para aproximar ou afastar.</p>
+      <p>Em <b>Compostos</b>, ajuste os níveis e clique em Aplicar.</p>
+    </div>
+  </div>
+
+  <!-- Janela de compostos: barras geradas por interface.js a partir de COMPOSTOS -->
+  <div class="janela-mac janela-compostos" id="janela-compostos" hidden>
+    <div class="titulo">
+      <button class="fechar" aria-label="Fechar">X</button>
+      <span>Compostos</span>
+    </div>
+    <div class="conteudo">
+      <p class="explica">0% = antes da indústria · 100% = pior cenário em 2100</p>
+      <div id="lista-compostos"></div>
+      <div class="rodape">
+        <button class="botao-mac secundario" id="botao-resetar">Resetar</button>
+        <button class="botao-mac" id="botao-aplicar">Aplicar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sobre os compostos: abas geradas por interface.js a partir de COMPOSTOS e SOBRE -->
+  <div class="janela-mac janela-sobre" id="janela-sobre" hidden>
+    <div class="titulo">
+      <button class="fechar" aria-label="Fechar">X</button>
+      <span>Sobre os compostos</span>
+    </div>
+    <div class="conteudo sobre">
+      <nav id="abas-sobre"></nav>
+      <article id="texto-sobre"></article>
+    </div>
+  </div>
+
+  <footer id="barra-ano" class="barra">
+    <span class="rotulo">ANO</span>
+    <input id="ano" type="range" min="2026" max="2100" value="2026" />
+    <span id="ano-valor">2026</span>
+  </footer>
+
+  <!-- Efeito de monitor antigo por cima de tudo (boot, desktop e app) -->
+  <div id="crt"></div>
+
+  <!-- sem src: interface.js baixa uma vez e toca de um blob: URL (ver ligarSom) -->
+  <audio id="musica" data-src="assets/audio/musica.mp3" loop preload="none"></audio>
+
+  <script src="config.js"></script>
+  <script src="geometria.js"></script>
+  <script src="camera.js"></script>
+  <script src="espaco.js"></script>
+  <script src="luz.js"></script>
+  <script src="planeta.js"></script>
+  <script src="mar.js"></script>
+  <script src="cidades.js"></script>
+  <script src="polos.js"></script>
+  <script src="gelo.js"></script>
+  <script src="vegetacao.js"></script>
+  <script src="fauna.js"></script>
+  <script src="atmosfera.js"></script>
+  <script src="orbita.js"></script>
+  <script src="dados.js"></script>
+  <script src="estado.js"></script>
+  <script src="matrix.js"></script>
+  <script src="icones.js"></script>
+  <script src="telas.js"></script>
+  <script src="interface.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
