@@ -1,14 +1,228 @@
 {
   "format": "p5front-export",
   "version": 1,
-  "createdAt": "2026-11-29T19:56:50.202Z",
+  "createdAt": "2026-12-02T18:44:48.394Z",
   "projects": [
+    {
+      "folder": "Projeto Final 3 A Mascara da Morte Rubra Angel Mansilla",
+      "id": "projeto-final-3-a-mascara-da-morte-rubra-angel-mansilla",
+      "name": "Projeto Final 3 A Mascara da Morte Rubra Angel Mansilla",
+      "origin": "native",
+      "lastModified": 1796237084889,
+      "title": "Projeto Final: A Máscara da Morte Rubra",
+      "tags": [
+        "AI",
+        "Claude",
+        "2d",
+        "shader",
+        "filme",
+        "animação",
+        "música",
+        "teatro de varetas",
+        "papel recortado",
+        "Edgar Allan Poe"
+      ],
+      "collection": "projeto final/Angel Mansilla/3",
+      "description": "# A Máscara da Morte Rubra\r\n\r\nProjeto final, entrega final  \r\nAutor: Angel Mansilla  \r\nDRE: 123691897\r\n\r\nEu gosto muito da obra do Edgar Allan Poe, então pro projeto final adaptei um conto dele que eu curto bastante, [A Máscara da Morte Rubra](https://pt.wikipedia.org/wiki/A_M%C3%A1scara_da_Morte_Rubra), como um teatro de varetas, com bonecos de papel recortado que alguém segura por baixo do palco. A visão que eu tenho desse conto é a peste matando os pobres lá embaixo, enquanto o príncipe e os amigos dele ficam trancados num castelo que ninguém consegue alcançar, fazendo um baile como se nada estivesse acontecendo, até a morte entrar mesmo assim.\r\n\r\nO filme tem 3 minutos e 44 segundos. Começa no pé do castelo, numa pilha de corpos: uma menina de lenço vermelho chega empurrando o pai morto num carrinho, joga ele na pilha, chora, quebra uma cruz e joga ela também, e depois entra sozinha, chorando, por uma fenda na pedra. Quando ela some, a cruz quebrada se junta no ar, vira de cabeça pra baixo e fica preta. Só aí as manchas da peste nos corpos incham e rasgam o pano, e de dentro saem ratos, que sobem o rochedo e entram no castelo por uma boca de esgoto. Lá em cima vem o baile nas sete salas, o relógio de ébano que faz todo mundo parar e a meia-noite, quando os ratos se atam pelo rabo na sala azul, num rei dos ratos, e viram o mascarado. Ele vai dançando até a sala preta, para o tempo, e o príncipe e a corte morrem dançando com ele. De vez em quando a câmera desce pra baixo do palco, e quem segura os bonecos da realeza é o povo doente da vila. No fim o manto cai vazio e o filme volta pra pilha de corpos, com a cruz ainda no ar, de cabeça pra baixo.\r\n\r\n## O que cada coisa quer dizer\r\n\r\n- O castelo lá no alto do rochedo, sem escada nem caminho, é a desigualdade social. O rei e os amigos dele ficam num lugar que o povo nunca vai conseguir alcançar.\r\n- Quando a menina quebra a cruz, ela perde a inocência e a fé. Depois de ver o pai morrer daquele jeito, a religião não faz mais sentido pra ela.\r\n- Os ratos conseguem subir onde ninguém sobe. Eles são as coisas das quais não dá pra fugir, como a força da natureza e as doenças. Muro e portão não seguram isso.\r\n- O povo segurando as varetas no porão não quer dizer que eles controlam o rei e a corte. Quer dizer que eles sustentam a corte: a festa lá em cima só existe por causa do trabalho dos pobres lá embaixo.\r\n- A dança macabra é pra ser macabra mesmo, e interessante de ver.\r\n- As varetas pretas do mascarado ninguém segura, elas só vêm lá de baixo. Não quis deixar claro quem controla ele, isso fica aberto pra cada um interpretar.\r\n- A lua de sangue no final é a morte de todo mundo que tava ali, o sangue de todos eles.\r\n\r\n## O que mudou na entrega final\r\n\r\n- A abertura nova, com a menina, a pilha de corpos e a cruz quebrada. Em close dá pra ver as lágrimas dela escorrendo antes de quebrar a cruz, e depois de jogar os pedaços ela cobre os olhos com a mão e as lágrimas escapam por baixo. Ela vai chorando assim até a fenda e entra antes de ver qualquer rato.\r\n- Os ratos nascem dos corpos: veias de sangue se espalham pelos lençóis, alguma coisa rasteja por baixo do pano, as manchas incham como bubões da peste e pulsam, até o pano rasgar, espirrar sangue e os ratos saírem molhados de vermelho. Eles sobem o rochedo e entram por uma boca de esgoto no pé da muralha, longe da corte.\r\n- Quando ela some, os pedaços da cruz tremem na pilha, sobem um pouco e se juntam no ar com um estalo. A cruz gira até ficar de cabeça pra baixo e o preto da peste toma a madeira, com a quebra acesa em vermelho. Só depois disso os ratos nascem.\r\n- No baile passam poucos ratos, quase escondidos. Na meia-noite a câmera desce fundo no porão e um rio de ratos corre pelas poças de luz que caem das frestas. Na nona badalada corta pra sala azul: os ratos se atam pelo rabo num rei dos ratos, uma roda viva que pulsa e flutua com uma luz vermelha no meio, depois se retorcem pra cima até a forma do mascarado, e o boneco aparece aos pedaços, cuspindo alguns ratos pra longe, até a máscara subir e ele levantar a cabeça.\r\n- Quando o manto cai vazio, os ratos saem de baixo dele e somem nas frestas do assoalho.\r\n- O último plano volta pra pilha, com a cruz de cabeça pra baixo ainda no ar, e abre até a vista do começo do filme, mas agora as janelas do castelo estão apagadas, a fogueira da vila virou brasa e a tocha apagou. Na última legenda, \"sobre tudo\" vai ficando vermelho letra por letra, junto com a lua.\r\n- As legendas agora são escritas a pena, letra por letra, em tinta de ouro, como num manuscrito, e desbotam pro sépia quando saem. Antes era um efeito de glitch, que não combinava com a época.\r\n- L desliga e liga as legendas e F põe em tela cheia.\r\n\r\n## O que consegui frente à ideia original\r\n\r\nA primeira ideia era um stop motion 2D, que já na parte 1 virou teatro de varetas, e a história do conto tá inteira no filme desde lá. As outras entregas mudaram o que tá em volta dela: na parte 2 o porão mostrou que quem segura a realeza é o povo da vila, e nessa os ratos mostram de onde vem o mascarado e como ele entra num castelo que ninguém alcança.\r\n\r\nNas entregas anteriores eu tinha planejado pra última legendas que dá pra desligar, tela cheia, créditos de papel depois da cortina, som de fogo nos braseiros e ajuste do som e do desempenho. Fiz as legendas, a tela cheia e a revisão do som do filme inteiro, que não estoura em nenhum ponto. Os créditos, o fogo dos braseiros e o ajuste de desempenho ficaram de fora, porque usei essa entrega pra história dos ratos em vez do acabamento.\r\n\r\n## Como usar\r\n\r\nAbre o `index.html` no navegador, ou carrega o ZIP no p5Front e aperta Run, daí é só clicar na cortina pra começar. Precisa de internet, porque o p5.js 2 (versão 2.3.4) vem do jsDelivr. O som é todo gerado no código, então não tem arquivo de áudio. Espaço pausa, as setas voltam ou avançam 5 segundos, R recomeça, L desliga as legendas e F põe em tela cheia.\r\n\r\n## Como fiz\r\n\r\nTudo é desenhado no canvas 2D. Cada peça de papel tem borda de tesoura, textura e uma sombra curta, e os bonecos são peças presas por tachinhas que giram em volta de um pivô. Por cima tem um shader de filtro, feito com `createFilterShader()` da aula 10, que faz a luz colorida dos vitrais, o foco curto, o grão e a palidez nas badaladas, e os raios de luz dos vitrais são outro shader. A música, uma valsa e o Dies irae, e todos os outros sons são feitos com Web Audio. O filme tem dois relógios, o do filme e o do mundo, que fica parado enquanto o tempo para.\r\n\r\nCada rato é um recorte de papel que corre sozinho até um ponto. Na meia-noite cada um tem um lugar numa das cinco voltas do rei dos ratos e outro na silhueta do mascarado, desenhada num canvas escondido. As voltas giram cada uma pra um lado e batem como um coração, e o vermelho do nó é uma luz a mais no shader. O boneco aparece por manchas que crescem de pontos da silhueta e clareiam cada rato que alcançam até ele virar pano. A cruz de cabeça pra baixo é a mesma peça de papel da menina, pintada de preto a partir da quebra. O último plano usa a mesma vila do começo com outra câmera. O código tá dividido em `papel.js` (as peças de papel), `bonecos.js`, `cenario.js` (as salas e os braseiros), `fora.js` (a vila e o rochedo), `abertura.js` (a menina e a pilha), `ratos.js`, `porao.js` (embaixo do palco), `fim.js` (o último plano), `som.js` e `sketch.js`, que tem o roteiro.\r\n\r\n## IA\r\n\r\nUsei o Claude pra escrever o código e testar o filme, e eu dirigi. A ideia dos ratos foi minha: a menina quebrando a cruz, as manchas virando ratos e os ratos se amontoando até virar o mascarado, que eu pedi pra aparecer na tela e não só ficar subentendido. Depois de ver o filme pedi que a menina não visse os ratos, que eles não entrassem junto com a corte e que virassem um rei dos ratos antes do mascarado, e depois que desse pra ver as lágrimas dela, a mão nos olhos, e que os ratos saíssem dos corpos de um jeito mais forte do que o sangue só escurecendo. Por último pedi que a cruz quebrada se juntasse de novo e ficasse de cabeça pra baixo. Primeiro ela subia junto com os ratos, crescendo e com uma aura, mas ficou grandioso demais, então ficou só a cruz virando e ficando preta antes dos ratos, e a menina chorando até entrar na fenda. O Claude detalhou o roteiro, fez o código e o som e conferiu o filme quadro a quadro e o som medido. Recusei outras ideias dele pra essa entrega, como uma simulação de computador e a morte saindo da tela.\r\n\r\n## Créditos\r\n\r\n- A Máscara da Morte Rubra (The Masque of the Red Death), de Edgar Allan Poe, 1842, domínio público: https://pt.wikipedia.org/wiki/A_M%C3%A1scara_da_Morte_Rubra\r\n- Dies irae, canto medieval, domínio público: https://pt.wikipedia.org/wiki/Dies_irae\r\n- Rei dos ratos, do folclore: https://pt.wikipedia.org/wiki/Rei_dos_ratos\r\n- Aula 10 - Shaders: https://github.com/esperanc/CreativeCoding2026/blob/main/10%20-%20Shaders/slides.md\r\n- p5.js: https://p5js.org/",
+      "hasThumb": true,
+      "files": [
+        "index.html",
+        "sketch.js",
+        "papel.js",
+        "bonecos.js",
+        "cenario.js",
+        "fora.js",
+        "ratos.js",
+        "abertura.js",
+        "fim.js",
+        "som.js",
+        "porao.js",
+        "README.md",
+        "thumbnail.png"
+      ]
+    },
+    {
+      "folder": "FinalParte1ArturTaboada",
+      "id": "finalparte1arturtaboada",
+      "name": "FinalParte1ArturTaboada",
+      "origin": "native",
+      "lastModified": 1796236813223,
+      "title": "Reconstituição",
+      "tags": [
+        "AI",
+        "Claude",
+        "fracture",
+        "shape-matching",
+        "inverse-problem",
+        "geometry",
+        "generative",
+        "p5js"
+      ],
+      "collection": "projeto final/ARTUR TABOADA DIOS CARVALHO/1",
+      "description": "# Reconstituição\n\nUm disco de vidro é atingido num ponto. Ele trinca, os cacos se afastam — e então o programa remonta o disco inteiro olhando **apenas para o formato das bordas quebradas**. A partir do momento em que os cacos se separam, quem remonta não sabe mais de onde veio nenhum deles: não recebe posição, não recebe rotação, não recebe vizinhança. Recebe um saco de contornos.\n\nA tese que o sketch quer tornar visível é esta: **a informação que permite remontar um objeto quebrado não está em lugar nenhum além da aspereza da fratura.** Uma superfície de ruptura frágil não é lisa — é rugosa, e a rugosidade é a *mesma* dos dois lados da quebra, porque os dois lados eram o mesmo lugar um instante antes. É por isso que um restaurador diz que dois cacos eram vizinhos sem nunca ter visto a peça inteira. Tirada a aspereza, não sobra nada: duas bordas lisas de mesmo comprimento são indistinguíveis.\n\nO disco tem uma borda lisa, que não é fratura, e ela está lá de propósito — é o contraexemplo dentro da própria peça. Nenhuma linha do programa fala em \"aro\" ou em \"borda original\"; mesmo assim ela nunca é usada para remontar nada, porque não tem o que dizer. Como isso acontece sozinho é a parte mais interessante do código, e está contada abaixo.\n\n## Como o sketch funciona\n\n**A quebra não é Voronoi.** Voronoi é o atalho de sempre e produz um padrão que não se parece com nada quebrado. O padrão aqui é o do impacto em placa frágil: trincas radiais partindo do ponto atingido e trincas circunferenciais ligando radiais vizinhas, com os anéis cada vez mais largos conforme se afastam — cacos miúdos perto da pancada, cacos grandes na periferia. É o desenho que qualquer um reconhece num para-brisa. Algumas trincas circunferenciais não vão até o fim, e onde elas falham dois cacos saem grudados num só; é o que tira a regularidade do leque.\n\n**A aspereza é auto-afim.** Cada trinca é uma soma de harmônicos com amplitude caindo com a frequência segundo um expoente, que é o jeito usual de escrever uma curva auto-afim. Em fratura frágil esse expoente ronda 0,8, medido assim em vidro, metal e rocha. Vale registrar que o número de harmônicos foi decidido pela aparência e confirmado pela medição: com poucos, o primeiro domina e a trinca serpenteia feito rio — na tela virava peça de quebra-cabeça, não vidro partido. Com muitos, o desenho fica certo **e** o casamento fica mais fácil, porque a informação que identifica uma borda está no número de ondulações independentes, não no tamanho delas.\n\n**O desgaste existe para o problema não ser de brincadeira.** Depois de separado, cada caco é amassado por conta própria. Sem isso, dois cacos vizinhos teriam a borda idêntica ao bit e o casamento seria exato — o que não acontece com nada que se quebra de verdade.\n\n**O que o solucionador recebe** é uma lista de polilinhas fechadas, em ordem sorteada, cada uma centrada no próprio centroide e girada por um ângulo aleatório. A linha que faz essa entrega está escrita de propósito para ser auditável: `resolver(sacola.contornos)`, e nada mais atravessa.\n\n**Como ele trabalha**, em cinco passos:\n\n1. Reamostra cada contorno a passo constante e guarda, em cada ponto, quanto a tangente girou desde ali — um número que não muda se o caco for girado ou arrastado.\n2. **Peneira:** para cada par de cacos, procura trechos em que esse giro acumulado corre junto nos dois, um deles lido ao contrário.\n3. **Confere:** em cada trecho candidato, acha por mínimos quadrados o movimento rígido que põe uma borda sobre a outra e mede o que sobra, em pixels. Depois estica o trecho pelas pontas até as duas bordas se afastarem.\n4. **Desambigua:** trechos rivais pela mesma beirada se anulam, a não ser que um seja bem mais longo que os outros.\n5. **Monta:** aceita os pares do mais longo para o mais curto, sem fechar ciclo, e percorre a árvore encaixando um caco de cada vez.\n\n**Não existe etapa de achar cantos**, e o passo 3 explica por quê: o canto aparece sozinho, como a posição em que duas bordas param de concordar. Procurá-lo antes seria procurar o que já vem de brinde — e, como a seção sobre IA conta, também não funciona.\n\n**A busca acontece na tela, aos poucos.** Resolver a quebra inteira de uma vez levava um quarto de segundo aqui e bem mais numa máquina lenta, e isso aparecia como uma tela branca no começo: o navegador não desenha quadro nenhum enquanto uma função não devolve. A varredura passou a ser feita alguns pares por quadro, com o ritmo calculado para a quebra inteira caber em cerca de duzentos quadros, qualquer que seja o número de cacos. O arranque caiu de 250 ms para menos de 20 ms — um quadro.\n\nNão foi só conserto de desempenho, e o ganho maior é outro: a busca é a parte mais interessante do programa e estava acontecendo escondida. Agora ela é a terceira fase. Um fio liga o par de cacos que está sendo comparado naquele instante, e cada trecho dado por coincidente pisca em azul e some em menos de um segundo. São as **tentativas** — por volta de oitenta e cinco delas numa quebra típica, contra cerca de vinte que sobrevivem às peneiras. O contraste entre os muitos piscas azuis e os poucos fios dourados que ficam no encaixe é a melhor explicação que achei do que o programa faz.\n\n**O aro cai fora no passo 4.** Um trecho áspero de fratura casa com um caco só, o que estava do outro lado. Um trecho liso casa com todo mundo que também tenha um trecho liso, porque não tem o que os distinga. Jogar fora os trechos reivindicados por vários parceiros elimina a borda original sem jamais mencioná-la.\n\n## O que foi medido\n\nVinte e cinco quebras seguidas, em navegador, somando 522 cacos:\n\n| | |\n|---|---|\n| cacos por quebra | 21,1 em média |\n| cacos devolvidos ao lugar certo | 526 de 528 — **99,6%** |\n| quebras remontadas por inteiro | 23 de 25 |\n| pior quebra isolada | 95% dos cacos recuperados |\n| pares de vizinhança aceitos | 501 |\n| pares aceitos que estavam **errados** | **nenhum** |\n| erro de posição depois de alinhar | 0,95 px |\n| tempo para resolver uma quebra | 262 ms, repartidos por ~200 quadros |\n| tempo do arranque, antes do primeiro quadro | cerca de 11 ms |\n\nNenhum falso positivo em 501 decisões é o número de que mais me orgulho, e ele não veio de sorte: veio de exigir que cada casamento passasse por três provas independentes — o giro acumulado, a distância em pixels e a unicidade.\n\n## O que não volta\n\nQuase tudo volta: em 25 quebras, 23 fecharam completas. O caco que sobra, quando sobra, é sempre do mesmo tipo — um dos miúdos do centro, pulverizados pela pancada. Isso não é defeito, é consequência direta da tese. Uma borda curta carrega poucas ondulações, e poucas ondulações não bastam para identificar ninguém. É exatamente o que acontece numa bancada de restauro, onde a caixinha de lascas sem destino fica para sempre ao lado da peça remontada.\n\nE o disco volta a ficar inteiro **torto**. Encaixe é informação relativa: os cacos sabem quem era vizinho de quem e não sabem que lado era para cima. Medindo o giro entre a reconstituição e a verdade nas 25 quebras, ele cai em qualquer lugar do círculo — 77°, −73°, −126°, 175°, −36°… A inclinação com que a peça termina não é um erro do programa: é a parte da pergunta que não tem resposta.\n\n## Inspiração\n\nA referência direta é a bancada de restauro arqueológico, onde a reconstituição de uma peça é feita por tentativa sobre o formato das fraturas, e onde a regra de ouro é que a quebra é a assinatura. A segunda é o *kintsugi*, pela ideia de que a linha da quebra pode ser o que há de mais informativo numa peça, em vez do que se esconde — daí os trechos casados acenderem em dourado no momento do encaixe, e só então.\n\n## O que vem nas próximas entregas\n\n**Etapa 2 — tornar o problema difícil de verdade.** Hoje a montagem é uma árvore: pares que fechariam ciclo são recusados, o que joga fora justamente a informação mais forte que existe. Se A encaixa em B, B em C e C em A, os três giros têm de somar zero, e um casamento falso quase nunca passa nesse teste. Com coerência de ciclos dá para (a) aceitar evidências fracas que hoje são descartadas, recuperando os cacos miúdos do centro, e (b) misturar na mesa os cacos de **dois** discos diferentes e tirar de letra, que é o problema real do arqueólogo. Junto vêm: peças faltando de propósito, a pancada no lugar em que o usuário clicar e com a força que ele der, e materiais diferentes — vidro temperado se estilhaça em grãos quase iguais, cerâmica racha em radiais longas, gelo lasca em conchas.\n\n**Etapa 3 — sair do plano e fechar o argumento.** A remontagem passa a ser de uma casca fina curva, quebrada em três dimensões: as bordas viram curvas no espaço, o casamento passa a comparar torção além de curvatura, e o encaixe vira um movimento rígido de seis graus de liberdade. E, se couber, a conclusão natural do tema: **inferir o caco que falta**. Fechada a remontagem, o buraco que sobra tem um contorno conhecido, e dele se pode deduzir a forma exata da peça perdida — que é literalmente o que um restaurador faz quando modela a reposição. Essa peça inferida seria exportável.\n\n## Sobre o uso de IA\n\nO artefato foi desenvolvido com auxílio do Claude (AI), a partir da minha escolha de tema e de muitas rodadas de medição em navegador. Este projeto foi, de longe, o que mais exigiu derrubar ideias por medição, e vale registrar quatro:\n\n**Achar cantos não funciona.** A primeira versão cortava cada contorno em arestas pelos cantos, para comparar aresta com aresta. Medindo o ângulo em cada canto verdadeiro: a mediana é 88°, ótima — mas os mais fracos viram 5°, enquanto a aspereza no meio de uma trinca chega a virar 42°. As duas populações se sobrepõem e não existe limiar que as separe. O método inteiro foi para o lixo.\n\n**Curvatura é ruidosa demais.** A segunda versão comparava curvatura ponto a ponto. As duas reamostragens caem em pontos ligeiramente diferentes da mesma borda, e só essa defasagem já produz uma discordância do tamanho do sinal — havia pares de vizinhos verdadeiros cuja corrida dava zero. A troca pelo giro *acumulado* resolveu: é uma soma em vez de uma diferença, e somar alisa o ruído em vez de amplificá-lo.\n\n**O aro encaixa mesmo, e isso não é bug.** A corrida falsa mais longa ficava inteira sobre a borda do disco — o raio dos seus pontos variava entre 228 e 230 num disco de 231 — com resíduo de 1,3 px, igual ao de um encaixe verdadeiro. Levei um tempo tentando consertar uma coisa que estava certa: duas partes do mesmo círculo *encaixam*, porque um círculo girado sobre si próprio continua sendo ele. O que falta ao aro não é semelhança, é informação, e isso exigiu um critério de natureza diferente — o da unicidade.\n\n**Quase acertei e estava errado, duas vezes seguidas.** Devolver só a corrida mais longa de cada par parecia óbvio; nos pares que eram *mesmo* vizinhos, a mais longa costumava ser a do aro, e o trecho de fratura, que é o que presta, ficava de fora. E a primeira versão da desambiguação derrubava as duas reivindicações rivais, o que fazia uma corrida falsa encostada numa verdadeira levar a verdadeira junto: sobravam sete de oitenta. As duas só apareceram porque eu estava contando quantos pares aceitos eram *de fato* vizinhos, e não só olhando se a tela ficava bonita.\n\nPor fim, duas correções de desempenho, que acabaram mudando o trabalho. A varredura de todo ponto contra todo ponto levava 2.150 ms por quebra. Indexando os pontos por uma etiqueta — quanto a tangente gira nos dezesseis passos seguintes —, cada ponto passa a ser comparado só com os poucos de etiqueta parecida, e o tempo caiu para 230 ms, sem perder um único casamento. Mesmo assim, 230 ms gastos de uma vez só travam o navegador, e o sintoma era uma tela branca ao apertar \"Run\". Reparti a varredura em alguns pares por quadro — e, ao fazer isso, percebi que estava escondendo justamente o que havia de mais interessante para quem assiste. A busca virou uma fase visível, que é hoje o trecho mais longo do ciclo.\n\n## Autor\n\nArtur Taboada Dios Carvalho\n\n## Como visualizar este projeto\n\n**Usando o ambiente online (p5front)**\n\n1. Acesse o ambiente de desenvolvimento utilizado na disciplina: [https://esperanc.github.io/p5front/](https://esperanc.github.io/p5front/).\n2. Copie todo o conteúdo do arquivo `sketch.js` deste zip e cole na área de edição de código do site.\n3. O resultado será renderizado na tela de visualização após o botão \"Run\" ser clicado. Cada ciclo leva cerca de dez segundos e tem seis tempos: o disco inteiro; a trinca correndo a partir do ponto atingido; os cacos se afastando; **a busca**, em que um fio liga o par que está sendo comparado e cada trecho tentado pisca em azul; a remontagem, com os trechos que sobreviveram acendendo em dourado; e o repouso. Vale esperar o ciclo todo pelo menos uma vez, e vale olhar com atenção a quarta parte, que é onde o programa decide tudo. Cada clique na tela — ou a tecla `R` — atinge um disco novo.\n\n### Controles\n\n| tecla / gesto | ação |\n|---|---|\n| clique ou `R` | atinge outro disco |\n| `espaço` | pausa |\n| `A` | avança para a próxima fase |\n| `E` | acende ou apaga os trechos casados |\n| `D` | mostra a conferência: quantos cacos voltaram ao lugar, quantos pares foram aceitos e quantos estavam certos |\n| `S` | salva a imagem num PNG |\n\nNenhuma biblioteca externa além do p5.js é necessária, e o sketch não carrega nenhum arquivo: toda a geometria nasce em código.",
+      "hasThumb": true,
+      "files": [
+        "index.html",
+        "sketch.js",
+        "style.css",
+        "thumbnail.png",
+        "README.md"
+      ]
+    },
+    {
+      "folder": "jardim encantado (1)",
+      "id": "jardim-encantado-1",
+      "name": "jardim encantado (1)",
+      "origin": "native",
+      "lastModified": 1796133384626,
+      "title": "Jardim Encantado",
+      "tags": [
+        "garden",
+        "music",
+        "abc music",
+        "AI"
+      ],
+      "collection": "projeto final/Taísa Evangelista de Oliveira Martello/3",
+      "description": "# O Jardim\nCada flor representa uma única nota da frase musical: as 7 espécies translúcidas e suas cores correspondem às notas (`C` a `B`), a altura do caule acompanha a oitava e a amplitude do balanço reflete a duração do tempo. Para manter o visual leve e orgânico, o jardim floresce uma frase por vez (até 12 notas) com transições suaves, conectando as notas consecutivas por rastros dourados de luz e permitindo tocar cada flor individualmente com um clique.\n\n# O que mudou desde a primeira entrega\n\n* **Identidade visual e estética botânica:** Evoluiu para um jardim noturno com 7 espécies de flores translúcidas (uma para cada nota de `C` a `B`), vaga-lumes e rastros dourados que conectam visualmente as notas consecutivas de uma mesma frase.\n* **Regra \"1 flor = 1 nota\" sem poluição visual:** Em vez de exibir todas as notas da música de uma vez ou reutilizar flores fixas para notas diferentes, o jardim passou a florescer uma frase musical por vez (até 12 notas) com transições suaves de entrada e saída.\n* **Parser completo de notação ABC:** Ganhou suporte a armaduras de clave (`K:`), acidentes dentro do compasso (`^`, `_`, `=`), oitavas, pausas (`z`), repetições (`|: ... :|`), ligaduras de prolongamento (`-`) e andamentos com frações (`Q: 1/8=116`).\n* **Qualidade sonora e musicalidade (Web Audio API):** Incorporou filtro passa-baixa para um timbre mais aveludado, *legato* entre notas, reverberação suave, dinâmica nos tempos fortes e acompanhamento harmônico em arpejo adaptado à tonalidade de cada música.\n* **Interface e repertório:** Ganhou uma barra flutuante minimalista com gaveta retrátil para editar ou colar novas partituras (`✎ ABC`) e uma biblioteca curada com peças que valorizam a estética do jardim (*Vitrine*, *Liebesleid*, *Für Elise*, *Asa Branca*, *Carinhoso*, *Brilha, Brilha, Estrelinha*, *Minueto em Sol* e *Ode à Alegria*).\n\n# Uso de inteligência artificial\n\nDurante o desenvolvimento deste projeto, a inteligência artificial (Gemini) foi utilizada como ferramenta de apoio técnico e criativo nas seguintes etapas:\n\n* **Refatoração e arquitetura de código:** Estruturação do agrupamento por frases musicais para manter o princípio de \"1 flor = 1 nota\" sem poluição visual, além das transições suaves entre trechos.\n* **Expansão do parser de notação ABC:** Implementação de suporte a armaduras de clave (`K:`), acidentes ocorrentes no compasso, ligaduras de prolongamento (`-`), repetições e cálculos de andamento com frações (`Q:`).\n* **Síntese sonora e Web Audio API:** Refinamento do timbre com filtro passa-baixa, *legato* entre notas, reverberação acústica e acompanhamento harmônico adaptado à tonalidade de cada peça.\n* **Curadoria e transcrição de partituras:** Adaptação, limpeza de cifras e composição de trechos em notação ABC para o repertório do jardim (incluindo *Vitrine*, *Liebesleid*, *Für Elise*, *Asa Branca*, *Carinhoso* e *Brilha, Brilha, Estrelinha*).\n\nLink do chat: https://share.gemini.google/Dj92dkHLueNa",
+      "hasThumb": true,
+      "files": [
+        "index.html",
+        "sketch.js",
+        "style.css",
+        "README.md",
+        "thumbnail.png"
+      ]
+    },
+    {
+      "folder": "projeto final julia vilela",
+      "id": "projeto-final-julia-vilela",
+      "name": "projeto final julia vilela",
+      "origin": "native",
+      "lastModified": 1796133321576,
+      "title": "",
+      "tags": [
+        "AI",
+        "generative art",
+        "geometric motion",
+        "p5.js",
+        "physics",
+        "bouncing balls",
+        "collision",
+        "network",
+        "graph",
+        "animation"
+      ],
+      "collection": "projeto final/Julia Vilela/1",
+      "description": "# Geometric Motion — Bolinhas em Rede\n\n**Collection:** projeto final/Júlia Vilela/1\n\n**Tags:** AI, generative art, geometric motion, p5.js, physics, bouncing balls, collision, network, graph, animation\n\n![thumbnail](thumbnail.png)\n\n## Descrição\n\nEsboço em p5.js inspirado em vídeos de *geometric motion art* e nos clássicos jogos de bolinhas que ricocheteiam nas paredes. Sobre um fundo preto, pequenas bolinhas verdes e vazadas vão surgindo uma a uma, cada uma com um anel que se expande no momento em que aparece. Na maior parte das vezes a nova bolinha nasce perto de uma que já existe, e assim a rede parece brotar de si mesma; de vez em quando ela surge num ponto qualquer da tela e começa um novo aglomerado.\n\nCada bolinha anda em linha reta, ricocheteia ao tocar as bordas da tela e bate nas outras bolinhas em choques elásticos, trocando de direção como num jogo de bilhar. A cada impacto, com a parede ou com outra bolinha, acende um pequeno clarão verde.\n\nEnquanto se movem, as bolinhas formam um grafo que muda o tempo todo. Quando duas delas ficam a menos de uma distância máxima, uma linha cresce da mais antiga em direção à mais nova. A espessura e o brilho da linha aumentam à medida que as bolinhas se aproximam, o que destaca triângulos e polígonos dentro de uma teia de ligações mais finas. Quando elas se afastam demais, a linha se recolhe e desaparece. Depois que todas as bolinhas nasceram, a composição continua em movimento por cerca de 10 segundos, esmaece e recomeça com uma nova formação aleatória.",
+      "hasThumb": true,
+      "files": [
+        "thumbnail.png",
+        "sketch.js",
+        "README.md",
+        "index.html"
+      ]
+    },
+    {
+      "folder": "ata das coisas que nao houve etapa 3",
+      "id": "ata-das-coisas-que-nao-houve-etapa-3",
+      "name": "ata das coisas que nao houve etapa 3",
+      "origin": "native",
+      "lastModified": 1796133281354,
+      "title": "Ata das Coisas que Não Houve - O direito de não apagar",
+      "tags": [
+        "AI",
+        "ChatGPT",
+        "generative-art",
+        "interactive",
+        "simulation",
+        "emergence",
+        "genealogy",
+        "sound",
+        "memoria",
+        "algorithmic-archive"
+      ],
+      "collection": "projeto final/Paulo Vitor Couto Doederlein/3",
+      "description": "# Ata das Coisas que Não Houve\n## O direito de não apagar\n\n**Paulo Vitor Couto Doederlein** · Programação Criativa 2026 · Projeto final, etapa 3\n\n### Proposta\n\nUma instituição consegue rever uma decisão sem apagar a evidência de que errou? Este cartório imaginário guarda dois caminhos em cada ato: o que se tornou oficial e o que foi recusado. Quando um ato é rasurado, a alternativa pode voltar a escrever. O documento original continua no arquivo com o registro de quem interveio. A auditoria também pode decidir pela abstenção e expõe a medida que sustenta essa decisão.\n\n### Uma maneira de ler a obra\n\nImporte o ZIP no p5Front e clique em **Run**. A simulação começa de imediato. Em telas pequenas, use **View** para ver a folha ampliada.\n\n1. Aguarde os primeiros quadrados, que representam atos registrados. Clique em um deles ou use **A** para abrir um processo.\n2. Em um ato vigente, use **C** para contestá-lo. A linha ciano mostra a alternativa que voltou a circular.\n3. Aguarde o primeiro documento da alternativa, depois pressione **F** para abri-lo. Use **P** para retornar ao ato rasurado e conferir sua autoria.\n4. Use **E** para voltar ao arquivo. A barra superior indica quando ocorre a próxima auditoria. No rodapé, compare a concentração observada com o limiar exigido para rasurar.\n\n| Controle | Ação |\n| --- | --- |\n| A ou clique em um ato | Abrir processo |\n| C | Contestar ato vigente |\n| P / F / N | Origem / filho, com prioridade para a resposta à rasura / próximo irmão |\n| E ou Esc | Voltar ao arquivo |\n| 1 / 2 / 3 | Arquivo / memória oficial / memória clandestina |\n| Espaço / H | Pausar / abrir ajuda, que também suspende a simulação |\n| V | Reduzir a velocidade a 30% |\n| M / + / − | Alternar som / ajustar volume |\n| S / X | Salvar imagem / exportar atos e auditorias em JSON |\n| R | Iniciar nova sessão |\n\n### O que observar\n\nFitas em âmbar e coral são trajetórias oficiais. Pontilhados ciano são alternativas. Quadrados representam atos e traços violetas marcam rasuras. Na consulta a uma família, as ligações mostram descendência. As ligações ciano identificam respostas diretas a rasuras, e a intervenção mais recente do visitante recebe um rastro destacado. Os rótulos tentam posições alternativas para reduzir a sobreposição.\n\nO arquivo usa dois campos vetoriais que recebem depósitos das trajetórias, difundem memória entre células vizinhas e a perdem em ritmos diferentes. A cada 540 passos de simulação, a auditoria examina os atos vigentes entre os **180 mais recentes**, alternando entre direção dominante, em oito setores, e família dominante. A intervenção exige pelo menos 24 atos vigentes e concentração de pelo menos 30% por direção ou 22% por família. A auditoria rasura até seis atos. O painel exibe o resultado, e o histórico exportado guarda a amostra, os limiares e os IDs rasurados. O primeiro ato de uma alternativa promovida é registrado após 42 passos de simulação.\n\nO capítulo altera o ritmo de reposição dos agentes oficiais. O áudio, desligado na abertura, usa eventos do próprio arquivo: um registro produz um clique tonal, uma rasura tem um pulso grave e uma abstenção tem um tom mais alto. A leitura visual funciona em silêncio.\n\n### Análise da proposta original\n\n| Ideia da primeira etapa | Resultado na entrega final |\n| --- | --- |\n| Um arquivo que preserva a direção recusada em cada ato | Os agentes escrevem decisões e alternativas, e a rasura promove uma alternativa a autora de novos atos. |\n| Grafo para rastrear as influências e as consequências de uma decisão | O grafo registra descendência direta e identifica qual ato nasceu como resposta a uma rasura. As influências indiretas entre trajetórias ficam distribuídas nos campos de memória. |\n| Memória oficial e clandestina reveladas por um fragment shader | Os dois campos estão acessíveis em camadas vetoriais selecionáveis. Eu deixei o shader fora para dedicar mais tempo à leitura do processo e à navegação entre atos. |\n| Capítulos e paisagem sonora de arquivo | Os capítulos respondem à amostra e às auditorias, modulando a população oficial. Fiz três sinais sintéticos para distinguir registro, rasura e abstenção. A ideia inicial de uma paisagem de papel e máquina de escrever ficou parcialmente realizada. |\n\nA proposta começou como uma “máquina que se arrepende”. Durante o desenvolvimento, o problema mais interessante passou a ser como tornar uma intervenção verificável. Na primeira etapa, o sistema rasurava parte da direção dominante. Na versão final, dominância por si só é insuficiente: a auditoria pode manter todos os atos em vigor e expõe a regra que usou. Os limiares são escolhas artísticas. Uma família numerosa pode ter razões legítimas para crescer, e o procedimento pode ser questionado mesmo quando é seguido corretamente.\n\nA parte mais bem resolvida, para mim, é o caminho de ida e volta entre o ato contestado e a resposta. É ali que a ideia de memória deixa de depender da descrição e vira uma ação. Na visão geral, a obra ainda se parece com outros campos generativos de trajetórias. A especificidade do cartório aparece quando se consegue ler a autoria da rasura, seguir a alternativa e voltar ao documento original. Famílias longas ainda podem ficar densas, e a sessão exportada serve como registro para leitura posterior, sem reconstrução da animação.\n\n### Implementação, referências e uso de IA\n\nCanvas 2D em p5.js 2.3.4, carregado por CDN, e som por Web Audio. O passo de simulação é fixo. A janela gráfica mostra até 180 atos recentes, enquanto o histórico preserva até 6.000 por sessão. Ao atingir esse limite, a simulação para e mantém a exportação disponível. Redimensionar recompõe os rastros e os campos, preservando os documentos e suas relações.\n\nA tag `AI` registra a assistência de ChatGPT/Codex no desenvolvimento, na revisão do código, na documentação e nos testes. A simulação executa regras explícitas de movimento, memória e auditoria.\n\n- [p5.js — saveCanvas](https://p5js.org/reference/p5/saveCanvas/)\n- [MDN — AudioContext](https://developer.mozilla.org/en-US/docs/Web/API/AudioContext)\n\n### Verificação\n\nTestes automatizados da lógica cobriram a abertura do arquivo, contestação em pausa, registro da resposta em 42 passos, navegação entre origem e resposta, troca de camadas, redimensionamento, auditorias que rasuram ou se abstêm, exportação e reinício.",
+      "hasThumb": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "sketch.js",
+        "README.md",
+        "thumbnail.png"
+      ]
+    },
+    {
+      "folder": "O Planeta Entre Visitas Entrega 3(1)",
+      "id": "o-planeta-entre-visitas-entrega-31",
+      "name": "O Planeta Entre Visitas Entrega 3(1)",
+      "origin": "native",
+      "lastModified": 1796133175566,
+      "title": "O planeta entre visitas",
+      "tags": [
+        "AI",
+        "ChatGPT",
+        "p5.js",
+        "WEBGL",
+        "programação criativa",
+        "memória",
+        "tempo",
+        "interação",
+        "constelação"
+      ],
+      "collection": "projeto final/Henrique Kezen V. H. Leite/3",
+      "description": "# O planeta entre visitas\n\n**Henrique Kezen Vieira Hardman Leite** · Programação Criativa · Projeto final, etapa 3.\n\nO que muda quando ninguém está olhando? Neste pequeno Jardim, observar uma rosa deixa um broto no chão e uma estrela no céu. Quando o visitante volta, o solo pode estar seco. O broto ainda está lá.\n\n## Da ideia original ao resultado\n\nNa primeira etapa, a proposta era guardar os gestos de cada visitante numa constelação. Na segunda, cada gesto ganhou um vestígio material: o olhar fez nascer um broto, a abertura da redoma deixou uma raiz e a chuva abriu um veio no solo. Para a última etapa, estavam previstos o efeito da ausência sobre a vegetação e a possibilidade de revisitar essas marcas. Os dois entraram na obra. Depois de uma chuva, a umidade diminui com as horas que passam entre visitas. Ao selecionar uma estrela, o arquivo mostra o que já existia naquele ponto da história e liga o gesto à sua marca no chão.\n\nA proposta inicial previa uma experiência contemplativa, sem vitória nem derrota. O Jardim conservou essa característica. A mudança aconteceu nas viagens: na Maré, escutar a transmissão por mais tempo deixa a onda chegar mais perto; na Areia, uma sequência regular de passos pode atrair a criatura. Esses desfechos dão consequências à decisão de permanecer ouvindo e ao ritmo de caminhar. Um resgate pode custar a gravação daquela viagem, mas as raízes e as estrelas que já estavam em casa continuam lá. A Órbita explora outro caminho: a passagem só aparece do ponto de vista em que duas ruas coincidem.\n\nA ideia de uma paisagem sonora ficou concentrada nos sinais da Maré. Já o arquivo guarda a sequência dos gestos e permite relê-los; ele não reproduz exatamente o clima, a posição da redoma ou cada gota de uma visita passada. Essa diferença aparece ao chover duas vezes na mesma visita: o solo volta a ficar molhado, enquanto a constelação conserva uma única estrela de chuva.\n\nVersões anteriores na galeria da disciplina: [Etapa 1 — O planeta que se lembra de você](https://esperanc.github.io/CreativeCoding2026/sketches/O%20planeta%20que%20se%20lembra%20de%20voce%20entrega%201/) · [Etapa 2 — O planeta que cria raízes](https://esperanc.github.io/CreativeCoding2026/sketches/O%20planeta%20que%20cria%20raizes%20entrega%202/).\n\n## Como abrir e experimentar\n\n1. No [p5front](https://esperanc.github.io/p5front/), use **Import…** e selecione o ZIP inteiro. **Run** executa a obra no painel do editor. Em telas estreitas, role o painel para alcançar os controles. Para ver o Jardim em uma janela maior, use **Stop** e depois **View**.\n2. No Jardim, escolha **Aproximar-se da rosa** e observe por cerca de dois segundos. Use **Ver o planeta** para encontrar a estrela rosada e o broto. Arraste para girar e use a roda ou a pinça para ajustar a distância.\n3. **Abrir redoma** cria uma raiz. **Deixar chover** cria um veio. Com a redoma aberta, a rosa recebe água e a umidade inicial é maior. Em **Imaginar 48 h de ausência**, observe o solo secar; **Voltar ao presente** encerra o ensaio sem gravar essa passagem de tempo.\n4. Toque em uma estrela ou use **Revisitar uma memória**. **Anterior** e **Próxima** percorrem as fichas. **Percorrer o planeta** oferece três enquadramentos guiados: a rosa, a árvore invertida e o céu.\n\n### As três viagens\n\n- **A Maré** (*Interestelar*). A boia transmite até três fragmentos do Jardim. É possível partir cedo; aos 12 segundos, a fuga começa sozinha. Desvie do metal e da água profunda com **←/→**, **A/D**, os botões ou o toque em um lado do oceano. Ao chegar à nave, alinhe-se ao centro. Embarcar com um fragmento ou mais deixa uma estrela violeta e um farol; a ficha guarda o número de fragmentos. O resgate perde a gravação. Em ambos os finais, o Jardim sente horas ficcionais adicionais. O som é opcional.\n- **Órbita Partida** (*A Origem*). Arraste a cidade ou use as setas para aproximar as duas pontas douradas. Mantenha-as alinhadas por cerca de meio segundo. A sombra cruza primeiro; então escolha **Atravessar** para chegar à rosa na janela. Em casa, a travessia fica registrada em duas luzes cor de cobre. Gire o Jardim para mudar a posição aparente de uma em relação à outra.\n- **Areia que Escuta** (*Duna*). Cada toque no cenário ou em **Dar um passo** cria uma pegada. No primeiro trecho, experimente um ritmo regular e observe a previsão da criatura. Depois, alterne pausas. A rota aberta tem 14 passos; a rota pelas pedras tem 20 e oferece abrigo no décimo. Chegar à raiz e **Derramar a gota** faz nascer uma flor fora da redoma. Em caso de captura, a caminhada recomeça na última pedra.\n\nÉ possível abandonar uma viagem pelo comando de saída ou por **Esc**. Sair antes do desfecho preserva o Jardim. A primeira chegada deixa um líquen. Outra chegada após pelo menos 30 minutos sem presença observada registra uma nova visita.\n\n## Como a obra foi construída\n\nO Jardim usa p5.js 2.2.3 e WebGL. A árvore invertida, o planeta e as gotas são construídos com primitivas reunidas em malhas reutilizáveis. Um shader desloca os vértices da água suspensa. A posição e o traçado de cada memória derivam de uma semente estável, para que uma marca continue reconhecível na volta. A Maré é desenhada em SVG. A Órbita usa Canvas 2D para projetar a cidade tridimensional; na Areia, o intervalo entre as pegadas determina a previsão da criatura.\n\nA chuva grava um instante real. A umidade decai em direção a 0,08 com tempo característico de 18 horas; o valor inicial após a chuva é 0,95 com a redoma aberta e 0,69 com ela fechada. O ensaio de 48 horas é uma prévia visual. As horas ficcionais da Maré alteram a umidade sem reescrever as datas reais. A floração da rosa tem também um ciclo próprio durante a sessão.\n\nAs memórias ficam em `localStorage` no navegador. Reabrir a obra no mesmo perfil e origem permite recuperá-las. O desenho exibe até 36 estrelas e as sete marcas mais recentes de cada tipo; os registros anteriores continuam acessíveis no arquivo. Se o navegador impedir a gravação, a interface avisa que a visita é temporária. **Recomeçar o planeta** pede confirmação antes de apagar o histórico.\n\nA entrada principal é `index.html`. Ela carrega a versão fixa de p5.js pela CDN jsDelivr. Se a biblioteca ou o WebGL ficar indisponível, o Jardim oferece uma projeção alternativa em Canvas 2D. Para uso local sem rede, extraia o ZIP inteiro, execute `python -m http.server 8000` na pasta e abra `http://localhost:8000/offline.html` para a versão 2D. A primeira abertura do próprio site p5front depende de rede. A miniatura na raiz representa os quatro ambientes.\n\n## Uso de IA e registro dos pedidos\n\nO projeto foi desenvolvido com auxílio de **ChatGPT**. Os pedidos abaixo orientaram a implementação da memória persistente, do ensaio de ausência e das interações dos destinos. O auxílio também incluiu revisão do código, testes no navegador e organização desta documentação. A relação entre a regra e a imagem pode ser examinada em `intervalo.js` (umidade e arquivo), `mare.js` (escuta e retorno), `orbita.js` (alinhamento) e `areia.js` (ritmo).\n\n**Pedido principal registrado na etapa 3**\n\n> A partir do ZIP da etapa 2, faça a terceira e última entrega de Programação Criativa. Mantenha a relação ação → estrela → marca e acrescente a passagem do tempo real: a umidade deve mudar na ausência sem remover o histórico. Use as escolhas de chuva e redoma para produzir paisagens distintas. Crie uma comparação de 48 horas que funcione sem esperar nem gravar valores fictícios, e um arquivo interativo que permita voltar às marcas antigas e ligar cada estrela escolhida à sua marca correspondente. Preserve a atmosfera contemplativa e evite placares. Mantenha p5.js v2 via CDN, a cena WEBGL, o suporte a mouse e toque e os dados exclusivamente no navegador. Entregue um ZIP independente, com thumbnail desta etapa e README que detalhe conceito, interação, algoritmo, limitações e a coleção /3.\n\n**Pedido complementar de implementação:** integrar ao Jardim um segundo planeta inspirado em *Interestelar*, com escuta opcional de três fragmentos, fuga de uma onda, bifurcações, nave visível e retorno persistente por embarque ou resgate.\n\n**Prompt de implementação da Órbita:** acrescente ao Jardim e à Maré um planeta-cidade inspirado em *A Origem*. Faça da perspectiva a mecânica: alinhar uma rua e uma sacada, ver a sombra cruzar e escolher atravessar. Sem perseguição. Ofereça controle por arraste, toque e teclado, saída livre e uma estrela dupla no Jardim.\n\n**Prompt de implementação do deserto:** criar um quarto planeta inspirado em *Duna*, onde o visitante descobre que é a regularidade das pegadas que atrai a criatura. Ensinar a regra sem punição, oferecer duas rotas e ligar o gesto de regar uma raiz a uma flor persistente fora da redoma.",
+      "hasThumb": true,
+      "files": [
+        "README.md",
+        "areia.js",
+        "index.html",
+        "intervalo.js",
+        "jardim-contingencia.js",
+        "mare.js",
+        "navegacao.js",
+        "offline.html",
+        "orbita.js",
+        "p5-LICENSE.txt",
+        "p5-NOTICE.txt",
+        "sketch.js",
+        "style.css",
+        "thumbnail.png"
+      ]
+    },
+    {
+      "folder": "trabalho final3 corrigido natan azevedo gomes",
+      "id": "trabalho-final3-corrigido-natan-azevedo-gomes",
+      "name": "trabalho final3 corrigido natan azevedo gomes",
+      "origin": "native",
+      "lastModified": 1796132898710,
+      "title": "Garçom Novato - Semana 3",
+      "tags": [
+        "generative",
+        "AI",
+        "Claude",
+        "restaurant",
+        "waiter",
+        "comedy",
+        "physics"
+      ],
+      "collection": "projeto final/Natan Gomes/3",
+      "description": "Mudei meus planos para essa etapa final. Tentei adicionar outro susto, mas achei que o pacing acabou ficando ruim, então removi. Não estava nem um pouco satisfeito com os efeitos sonoros, então ajustei bastante. Também melhorei os modelos dos personagens, principalmente os braços cilíndricos e o cabelo. \n\nAdicionei um epílogo com o garçom varrendo o restaurante depois de fechar e derrubando uma mesa, acho que adiciona mais uma camada de comédia. Também adicionei decoração nas paredes do restaurante.",
+      "hasThumb": true,
+      "files": [
+        "index.html",
+        "sketch.js",
+        "style.css",
+        "thumbnail.png",
+        "README.md"
+      ]
+    },
     {
       "folder": "projeto final 3 joao galetti",
       "id": "projeto-final-3-joao-galetti",
       "name": "projeto final 3 joao galetti",
       "origin": "native",
-      "lastModified": 1795982194266,
+      "lastModified": 1796132878736,
       "title": "Laços, música para fitas que não terminam",
       "tags": [
         "AI",
@@ -37,30 +251,6 @@
         "README.md",
         "index.html",
         "sketch.js",
-        "thumbnail.png"
-      ]
-    },
-    {
-      "folder": "jardim encantado (1)",
-      "id": "jardim-encantado-1",
-      "name": "jardim encantado (1)",
-      "origin": "native",
-      "lastModified": 1795981950276,
-      "title": "Jardim Encantado",
-      "tags": [
-        "garden",
-        "music",
-        "abc music",
-        "AI"
-      ],
-      "collection": "Trabalho final/Taísa Evangelista de Oliveira Martello/3",
-      "description": "# O Jardim\nCada flor representa uma única nota da frase musical: as 7 espécies translúcidas e suas cores correspondem às notas (`C` a `B`), a altura do caule acompanha a oitava e a amplitude do balanço reflete a duração do tempo. Para manter o visual leve e orgânico, o jardim floresce uma frase por vez (até 12 notas) com transições suaves, conectando as notas consecutivas por rastros dourados de luz e permitindo tocar cada flor individualmente com um clique.\n\n# O que mudou desde a primeira entrega\n\n* **Identidade visual e estética botânica:** Evoluiu para um jardim noturno com 7 espécies de flores translúcidas (uma para cada nota de `C` a `B`), vaga-lumes e rastros dourados que conectam visualmente as notas consecutivas de uma mesma frase.\n* **Regra \"1 flor = 1 nota\" sem poluição visual:** Em vez de exibir todas as notas da música de uma vez ou reutilizar flores fixas para notas diferentes, o jardim passou a florescer uma frase musical por vez (até 12 notas) com transições suaves de entrada e saída.\n* **Parser completo de notação ABC:** Ganhou suporte a armaduras de clave (`K:`), acidentes dentro do compasso (`^`, `_`, `=`), oitavas, pausas (`z`), repetições (`|: ... :|`), ligaduras de prolongamento (`-`) e andamentos com frações (`Q: 1/8=116`).\n* **Qualidade sonora e musicalidade (Web Audio API):** Incorporou filtro passa-baixa para um timbre mais aveludado, *legato* entre notas, reverberação suave, dinâmica nos tempos fortes e acompanhamento harmônico em arpejo adaptado à tonalidade de cada música.\n* **Interface e repertório:** Ganhou uma barra flutuante minimalista com gaveta retrátil para editar ou colar novas partituras (`✎ ABC`) e uma biblioteca curada com peças que valorizam a estética do jardim (*Vitrine*, *Liebesleid*, *Für Elise*, *Asa Branca*, *Carinhoso*, *Brilha, Brilha, Estrelinha*, *Minueto em Sol* e *Ode à Alegria*).\n\n# Uso de inteligência artificial\n\nDurante o desenvolvimento deste projeto, a inteligência artificial (Gemini) foi utilizada como ferramenta de apoio técnico e criativo nas seguintes etapas:\n\n* **Refatoração e arquitetura de código:** Estruturação do agrupamento por frases musicais para manter o princípio de \"1 flor = 1 nota\" sem poluição visual, além das transições suaves entre trechos.\n* **Expansão do parser de notação ABC:** Implementação de suporte a armaduras de clave (`K:`), acidentes ocorrentes no compasso, ligaduras de prolongamento (`-`), repetições e cálculos de andamento com frações (`Q:`).\n* **Síntese sonora e Web Audio API:** Refinamento do timbre com filtro passa-baixa, *legato* entre notas, reverberação acústica e acompanhamento harmônico adaptado à tonalidade de cada peça.\n* **Curadoria e transcrição de partituras:** Adaptação, limpeza de cifras e composição de trechos em notação ABC para o repertório do jardim (incluindo *Vitrine*, *Liebesleid*, *Für Elise*, *Asa Branca*, *Carinhoso* e *Brilha, Brilha, Estrelinha*).\n\nLink do chat: https://share.gemini.google/Dj92dkHLueNa",
-      "hasThumb": true,
-      "files": [
-        "index.html",
-        "sketch.js",
-        "style.css",
-        "README.md",
         "thumbnail.png"
       ]
     },
@@ -356,36 +546,6 @@
       ]
     },
     {
-      "folder": "ata das coisas que nao houve etapa 3",
-      "id": "ata-das-coisas-que-nao-houve-etapa-3",
-      "name": "ata das coisas que nao houve etapa 3",
-      "origin": "native",
-      "lastModified": 1795961756920,
-      "title": "Ata das Coisas que Não Houve - O direito de não apagar",
-      "tags": [
-        "AI",
-        "ChatGPT",
-        "generative-art",
-        "interactive",
-        "simulation",
-        "emergence",
-        "genealogy",
-        "sound",
-        "memoria",
-        "algorithmic-archive"
-      ],
-      "collection": "projeto final/PAULO VITOR COUTO DOEDERLEIN/3",
-      "description": "# Ata das Coisas que Não Houve\n## O direito de não apagar\n\n**Paulo Vitor Couto Doederlein** · Programação Criativa 2026 · Projeto final, etapa 3\n\n### Proposta\n\nUma instituição consegue rever uma decisão sem apagar a evidência de que errou? Este cartório imaginário guarda dois caminhos em cada ato: o que se tornou oficial e o que foi recusado. Quando um ato é rasurado, a alternativa pode voltar a escrever. O documento original continua no arquivo com o registro de quem interveio. A auditoria também pode decidir pela abstenção e expõe a medida que sustenta essa decisão.\n\n### Uma maneira de ler a obra\n\nImporte o ZIP no p5Front e clique em **Run**. A simulação começa de imediato. Em telas pequenas, use **View** para ver a folha ampliada.\n\n1. Aguarde os primeiros quadrados, que representam atos registrados. Clique em um deles ou use **A** para abrir um processo.\n2. Em um ato vigente, use **C** para contestá-lo. A linha ciano mostra a alternativa que voltou a circular.\n3. Aguarde o primeiro documento da alternativa, depois pressione **F** para abri-lo. Use **P** para retornar ao ato rasurado e conferir sua autoria.\n4. Use **E** para voltar ao arquivo. A barra superior indica quando ocorre a próxima auditoria. No rodapé, compare a concentração observada com o limiar exigido para rasurar.\n\n| Controle | Ação |\n| --- | --- |\n| A ou clique em um ato | Abrir processo |\n| C | Contestar ato vigente |\n| P / F / N | Origem / filho, com prioridade para a resposta à rasura / próximo irmão |\n| E ou Esc | Voltar ao arquivo |\n| 1 / 2 / 3 | Arquivo / memória oficial / memória clandestina |\n| Espaço / H | Pausar / abrir ajuda, que também suspende a simulação |\n| V | Reduzir a velocidade a 30% |\n| M / + / − | Alternar som / ajustar volume |\n| S / X | Salvar imagem / exportar atos e auditorias em JSON |\n| R | Iniciar nova sessão |\n\n### O que observar\n\nFitas em âmbar e coral são trajetórias oficiais. Pontilhados ciano são alternativas. Quadrados representam atos e traços violetas marcam rasuras. Na consulta a uma família, as ligações mostram descendência. As ligações ciano identificam respostas diretas a rasuras, e a intervenção mais recente do visitante recebe um rastro destacado. Os rótulos tentam posições alternativas para reduzir a sobreposição.\n\nO arquivo usa dois campos vetoriais que recebem depósitos das trajetórias, difundem memória entre células vizinhas e a perdem em ritmos diferentes. A cada 540 passos de simulação, a auditoria examina os atos vigentes entre os **180 mais recentes**, alternando entre direção dominante, em oito setores, e família dominante. A intervenção exige pelo menos 24 atos vigentes e concentração de pelo menos 30% por direção ou 22% por família. A auditoria rasura até seis atos. O painel exibe o resultado, e o histórico exportado guarda a amostra, os limiares e os IDs rasurados. O primeiro ato de uma alternativa promovida é registrado após 42 passos de simulação.\n\nO capítulo altera o ritmo de reposição dos agentes oficiais. O áudio, desligado na abertura, usa eventos do próprio arquivo: um registro produz um clique tonal, uma rasura tem um pulso grave e uma abstenção tem um tom mais alto. A leitura visual funciona em silêncio.\n\n### Análise da proposta original\n\n| Ideia da primeira etapa | Resultado na entrega final |\n| --- | --- |\n| Um arquivo que preserva a direção recusada em cada ato | Os agentes escrevem decisões e alternativas, e a rasura promove uma alternativa a autora de novos atos. |\n| Grafo para rastrear as influências e as consequências de uma decisão | O grafo registra descendência direta e identifica qual ato nasceu como resposta a uma rasura. As influências indiretas entre trajetórias ficam distribuídas nos campos de memória. |\n| Memória oficial e clandestina reveladas por um fragment shader | Os dois campos estão acessíveis em camadas vetoriais selecionáveis. Eu deixei o shader fora para dedicar mais tempo à leitura do processo e à navegação entre atos. |\n| Capítulos e paisagem sonora de arquivo | Os capítulos respondem à amostra e às auditorias, modulando a população oficial. Fiz três sinais sintéticos para distinguir registro, rasura e abstenção. A ideia inicial de uma paisagem de papel e máquina de escrever ficou parcialmente realizada. |\n\nA proposta começou como uma “máquina que se arrepende”. Durante o desenvolvimento, o problema mais interessante passou a ser como tornar uma intervenção verificável. Na primeira etapa, o sistema rasurava parte da direção dominante. Na versão final, dominância por si só é insuficiente: a auditoria pode manter todos os atos em vigor e expõe a regra que usou. Os limiares são escolhas artísticas. Uma família numerosa pode ter razões legítimas para crescer, e o procedimento pode ser questionado mesmo quando é seguido corretamente.\n\nA parte mais bem resolvida, para mim, é o caminho de ida e volta entre o ato contestado e a resposta. É ali que a ideia de memória deixa de depender da descrição e vira uma ação. Na visão geral, a obra ainda se parece com outros campos generativos de trajetórias. A especificidade do cartório aparece quando se consegue ler a autoria da rasura, seguir a alternativa e voltar ao documento original. Famílias longas ainda podem ficar densas, e a sessão exportada serve como registro para leitura posterior, sem reconstrução da animação.\n\n### Implementação, referências e uso de IA\n\nCanvas 2D em p5.js 2.3.4, carregado por CDN, e som por Web Audio. O passo de simulação é fixo. A janela gráfica mostra até 180 atos recentes, enquanto o histórico preserva até 6.000 por sessão. Ao atingir esse limite, a simulação para e mantém a exportação disponível. Redimensionar recompõe os rastros e os campos, preservando os documentos e suas relações.\n\nA tag `AI` registra a assistência de ChatGPT/Codex no desenvolvimento, na revisão do código, na documentação e nos testes. A simulação executa regras explícitas de movimento, memória e auditoria.\n\n- [p5.js — saveCanvas](https://p5js.org/reference/p5/saveCanvas/)\n- [MDN — AudioContext](https://developer.mozilla.org/en-US/docs/Web/API/AudioContext)\n\n### Verificação\n\nTestes automatizados da lógica cobriram a abertura do arquivo, contestação em pausa, registro da resposta em 42 passos, navegação entre origem e resposta, troca de camadas, redimensionamento, auditorias que rasuram ou se abstêm, exportação e reinício.",
-      "hasThumb": true,
-      "files": [
-        "index.html",
-        "style.css",
-        "sketch.js",
-        "README.md",
-        "thumbnail.png"
-      ]
-    },
-    {
       "folder": "Rounds",
       "id": "rounds",
       "name": "Rounds",
@@ -510,33 +670,6 @@
         "README.md",
         "sketch.js",
         "scanner.js"
-      ]
-    },
-    {
-      "folder": "trabalho final3 natan azevedo gomes",
-      "id": "trabalho-final3-natan-azevedo-gomes",
-      "name": "trabalho final3 natan azevedo gomes",
-      "origin": "native",
-      "lastModified": 1795960652561,
-      "title": "Garçom Novato - Semana 3",
-      "tags": [
-        "generative",
-        "AI",
-        "Claude",
-        "restaurant",
-        "waiter",
-        "comedy",
-        "physics"
-      ],
-      "collection": "projeto final/Natan Gomes/3",
-      "description": "Mudei meus planos para essa etapa final. Tentei adicionar outro susto, mas achei que o pacing acabou ficando ruim, então removi. Não estava nem um pouco satisfeito com os efeitos sonoros, então ajustei bastante. Também melhorei os modelos dos personagens, principalmente os braços cilíndricos e o cabelo. \n\nAdicionei um epílogo com o garçom varrendo o restaurante depois de fechar e derrubando uma mesa, acho que adiciona mais uma camada de comédia. Também adicionei decoração nas paredes do restaurante.",
-      "hasThumb": true,
-      "files": [
-        "index.html",
-        "sketch.js",
-        "style.css",
-        "thumbnail.png",
-        "README.md"
       ]
     },
     {
@@ -851,44 +984,6 @@
         "fonte/peca.js",
         "fonte/sala.js",
         "fonte/sketch.js"
-      ]
-    },
-    {
-      "folder": "O Planeta Entre Visitas Entrega 3(1)",
-      "id": "o-planeta-entre-visitas-entrega-31",
-      "name": "O Planeta Entre Visitas Entrega 3(1)",
-      "origin": "native",
-      "lastModified": 1795874870471,
-      "title": "O planeta entre visitas",
-      "tags": [
-        "AI",
-        "ChatGPT",
-        "p5.js",
-        "WEBGL",
-        "programação criativa",
-        "memória",
-        "tempo",
-        "interação",
-        "constelação"
-      ],
-      "collection": "projeto final/HENRIQUE KEZEN VIEIRA HARDMAN LEITE/3",
-      "description": "# O planeta entre visitas\n\n**Henrique Kezen Vieira Hardman Leite** · Programação Criativa · Projeto final, etapa 3.\n\nO que muda quando ninguém está olhando? Neste pequeno Jardim, observar uma rosa deixa um broto no chão e uma estrela no céu. Quando o visitante volta, o solo pode estar seco. O broto ainda está lá.\n\n## Da ideia original ao resultado\n\nNa primeira etapa, a proposta era guardar os gestos de cada visitante numa constelação. Na segunda, cada gesto ganhou um vestígio material: o olhar fez nascer um broto, a abertura da redoma deixou uma raiz e a chuva abriu um veio no solo. Para a última etapa, estavam previstos o efeito da ausência sobre a vegetação e a possibilidade de revisitar essas marcas. Os dois entraram na obra. Depois de uma chuva, a umidade diminui com as horas que passam entre visitas. Ao selecionar uma estrela, o arquivo mostra o que já existia naquele ponto da história e liga o gesto à sua marca no chão.\n\nA proposta inicial previa uma experiência contemplativa, sem vitória nem derrota. O Jardim conservou essa característica. A mudança aconteceu nas viagens: na Maré, escutar a transmissão por mais tempo deixa a onda chegar mais perto; na Areia, uma sequência regular de passos pode atrair a criatura. Esses desfechos dão consequências à decisão de permanecer ouvindo e ao ritmo de caminhar. Um resgate pode custar a gravação daquela viagem, mas as raízes e as estrelas que já estavam em casa continuam lá. A Órbita explora outro caminho: a passagem só aparece do ponto de vista em que duas ruas coincidem.\n\nA ideia de uma paisagem sonora ficou concentrada nos sinais da Maré. Já o arquivo guarda a sequência dos gestos e permite relê-los; ele não reproduz exatamente o clima, a posição da redoma ou cada gota de uma visita passada. Essa diferença aparece ao chover duas vezes na mesma visita: o solo volta a ficar molhado, enquanto a constelação conserva uma única estrela de chuva.\n\nVersões anteriores na galeria da disciplina: [Etapa 1 — O planeta que se lembra de você](https://esperanc.github.io/CreativeCoding2026/sketches/O%20planeta%20que%20se%20lembra%20de%20voce%20entrega%201/) · [Etapa 2 — O planeta que cria raízes](https://esperanc.github.io/CreativeCoding2026/sketches/O%20planeta%20que%20cria%20raizes%20entrega%202/).\n\n## Como abrir e experimentar\n\n1. No [p5front](https://esperanc.github.io/p5front/), use **Import…** e selecione o ZIP inteiro. **Run** executa a obra no painel do editor. Em telas estreitas, role o painel para alcançar os controles. Para ver o Jardim em uma janela maior, use **Stop** e depois **View**.\n2. No Jardim, escolha **Aproximar-se da rosa** e observe por cerca de dois segundos. Use **Ver o planeta** para encontrar a estrela rosada e o broto. Arraste para girar e use a roda ou a pinça para ajustar a distância.\n3. **Abrir redoma** cria uma raiz. **Deixar chover** cria um veio. Com a redoma aberta, a rosa recebe água e a umidade inicial é maior. Em **Imaginar 48 h de ausência**, observe o solo secar; **Voltar ao presente** encerra o ensaio sem gravar essa passagem de tempo.\n4. Toque em uma estrela ou use **Revisitar uma memória**. **Anterior** e **Próxima** percorrem as fichas. **Percorrer o planeta** oferece três enquadramentos guiados: a rosa, a árvore invertida e o céu.\n\n### As três viagens\n\n- **A Maré** (*Interestelar*). A boia transmite até três fragmentos do Jardim. É possível partir cedo; aos 12 segundos, a fuga começa sozinha. Desvie do metal e da água profunda com **←/→**, **A/D**, os botões ou o toque em um lado do oceano. Ao chegar à nave, alinhe-se ao centro. Embarcar com um fragmento ou mais deixa uma estrela violeta e um farol; a ficha guarda o número de fragmentos. O resgate perde a gravação. Em ambos os finais, o Jardim sente horas ficcionais adicionais. O som é opcional.\n- **Órbita Partida** (*A Origem*). Arraste a cidade ou use as setas para aproximar as duas pontas douradas. Mantenha-as alinhadas por cerca de meio segundo. A sombra cruza primeiro; então escolha **Atravessar** para chegar à rosa na janela. Em casa, a travessia fica registrada em duas luzes cor de cobre. Gire o Jardim para mudar a posição aparente de uma em relação à outra.\n- **Areia que Escuta** (*Duna*). Cada toque no cenário ou em **Dar um passo** cria uma pegada. No primeiro trecho, experimente um ritmo regular e observe a previsão da criatura. Depois, alterne pausas. A rota aberta tem 14 passos; a rota pelas pedras tem 20 e oferece abrigo no décimo. Chegar à raiz e **Derramar a gota** faz nascer uma flor fora da redoma. Em caso de captura, a caminhada recomeça na última pedra.\n\nÉ possível abandonar uma viagem pelo comando de saída ou por **Esc**. Sair antes do desfecho preserva o Jardim. A primeira chegada deixa um líquen. Outra chegada após pelo menos 30 minutos sem presença observada registra uma nova visita.\n\n## Como a obra foi construída\n\nO Jardim usa p5.js 2.2.3 e WebGL. A árvore invertida, o planeta e as gotas são construídos com primitivas reunidas em malhas reutilizáveis. Um shader desloca os vértices da água suspensa. A posição e o traçado de cada memória derivam de uma semente estável, para que uma marca continue reconhecível na volta. A Maré é desenhada em SVG. A Órbita usa Canvas 2D para projetar a cidade tridimensional; na Areia, o intervalo entre as pegadas determina a previsão da criatura.\n\nA chuva grava um instante real. A umidade decai em direção a 0,08 com tempo característico de 18 horas; o valor inicial após a chuva é 0,95 com a redoma aberta e 0,69 com ela fechada. O ensaio de 48 horas é uma prévia visual. As horas ficcionais da Maré alteram a umidade sem reescrever as datas reais. A floração da rosa tem também um ciclo próprio durante a sessão.\n\nAs memórias ficam em `localStorage` no navegador. Reabrir a obra no mesmo perfil e origem permite recuperá-las. O desenho exibe até 36 estrelas e as sete marcas mais recentes de cada tipo; os registros anteriores continuam acessíveis no arquivo. Se o navegador impedir a gravação, a interface avisa que a visita é temporária. **Recomeçar o planeta** pede confirmação antes de apagar o histórico.\n\nA entrada principal é `index.html`. Ela carrega a versão fixa de p5.js pela CDN jsDelivr. Se a biblioteca ou o WebGL ficar indisponível, o Jardim oferece uma projeção alternativa em Canvas 2D. Para uso local sem rede, extraia o ZIP inteiro, execute `python -m http.server 8000` na pasta e abra `http://localhost:8000/offline.html` para a versão 2D. A primeira abertura do próprio site p5front depende de rede. A miniatura na raiz representa os quatro ambientes.\n\n## Uso de IA e registro dos pedidos\n\nO projeto foi desenvolvido com auxílio de **ChatGPT**. Os pedidos abaixo orientaram a implementação da memória persistente, do ensaio de ausência e das interações dos destinos. O auxílio também incluiu revisão do código, testes no navegador e organização desta documentação. A relação entre a regra e a imagem pode ser examinada em `intervalo.js` (umidade e arquivo), `mare.js` (escuta e retorno), `orbita.js` (alinhamento) e `areia.js` (ritmo).\n\n**Pedido principal registrado na etapa 3**\n\n> A partir do ZIP da etapa 2, faça a terceira e última entrega de Programação Criativa. Mantenha a relação ação → estrela → marca e acrescente a passagem do tempo real: a umidade deve mudar na ausência sem remover o histórico. Use as escolhas de chuva e redoma para produzir paisagens distintas. Crie uma comparação de 48 horas que funcione sem esperar nem gravar valores fictícios, e um arquivo interativo que permita voltar às marcas antigas e ligar cada estrela escolhida à sua marca correspondente. Preserve a atmosfera contemplativa e evite placares. Mantenha p5.js v2 via CDN, a cena WEBGL, o suporte a mouse e toque e os dados exclusivamente no navegador. Entregue um ZIP independente, com thumbnail desta etapa e README que detalhe conceito, interação, algoritmo, limitações e a coleção /3.\n\n**Pedido complementar de implementação:** integrar ao Jardim um segundo planeta inspirado em *Interestelar*, com escuta opcional de três fragmentos, fuga de uma onda, bifurcações, nave visível e retorno persistente por embarque ou resgate.\n\n**Prompt de implementação da Órbita:** acrescente ao Jardim e à Maré um planeta-cidade inspirado em *A Origem*. Faça da perspectiva a mecânica: alinhar uma rua e uma sacada, ver a sombra cruzar e escolher atravessar. Sem perseguição. Ofereça controle por arraste, toque e teclado, saída livre e uma estrela dupla no Jardim.\n\n**Prompt de implementação do deserto:** criar um quarto planeta inspirado em *Duna*, onde o visitante descobre que é a regularidade das pegadas que atrai a criatura. Ensinar a regra sem punição, oferecer duas rotas e ligar o gesto de regar uma raiz a uma flor persistente fora da redoma.",
-      "hasThumb": true,
-      "files": [
-        "README.md",
-        "areia.js",
-        "index.html",
-        "intervalo.js",
-        "jardim-contingencia.js",
-        "mare.js",
-        "navegacao.js",
-        "offline.html",
-        "orbita.js",
-        "p5-LICENSE.txt",
-        "p5-NOTICE.txt",
-        "sketch.js",
-        "style.css",
-        "thumbnail.png"
       ]
     },
     {
@@ -2976,35 +3071,6 @@
       ]
     },
     {
-      "folder": "projeto final julia vilela",
-      "id": "projeto-final-julia-vilela",
-      "name": "projeto final julia vilela",
-      "origin": "native",
-      "lastModified": 1794755559574,
-      "title": "",
-      "tags": [
-        "AI",
-        "generative art",
-        "geometric motion",
-        "p5.js",
-        "physics",
-        "bouncing balls",
-        "collision",
-        "network",
-        "graph",
-        "animation"
-      ],
-      "collection": "projeto final/Julia Vilela/1",
-      "description": "# Geometric Motion — Bolinhas em Rede\n\n**Collection:** projeto final/Júlia Vilela/1\n\n**Tags:** AI, generative art, geometric motion, p5.js, physics, bouncing balls, collision, network, graph, animation\n\n![thumbnail](thumbnail.png)\n\n## Descrição\n\nEsboço em p5.js inspirado em vídeos de *geometric motion art* e nos clássicos jogos de bolinhas que ricocheteiam nas paredes. Sobre um fundo preto, pequenas bolinhas verdes e vazadas vão surgindo uma a uma, cada uma com um anel que se expande no momento em que aparece. Na maior parte das vezes a nova bolinha nasce perto de uma que já existe, e assim a rede parece brotar de si mesma; de vez em quando ela surge num ponto qualquer da tela e começa um novo aglomerado.\n\nCada bolinha anda em linha reta, ricocheteia ao tocar as bordas da tela e bate nas outras bolinhas em choques elásticos, trocando de direção como num jogo de bilhar. A cada impacto, com a parede ou com outra bolinha, acende um pequeno clarão verde.\n\nEnquanto se movem, as bolinhas formam um grafo que muda o tempo todo. Quando duas delas ficam a menos de uma distância máxima, uma linha cresce da mais antiga em direção à mais nova. A espessura e o brilho da linha aumentam à medida que as bolinhas se aproximam, o que destaca triângulos e polígonos dentro de uma teia de ligações mais finas. Quando elas se afastam demais, a linha se recolhe e desaparece. Depois que todas as bolinhas nasceram, a composição continua em movimento por cerca de 10 segundos, esmaece e recomeça com uma nova formação aleatória.",
-      "hasThumb": true,
-      "files": [
-        "thumbnail.png",
-        "sketch.js",
-        "README.md",
-        "index.html"
-      ]
-    },
-    {
       "folder": "desabrochar de flor com reflexo",
       "id": "desabrochar-de-flor-com-reflexo",
       "name": "desabrochar de flor com reflexo",
@@ -3246,34 +3312,6 @@
         "sketch.js",
         "README.md",
         "thumbnail.png"
-      ]
-    },
-    {
-      "folder": "FinalParte1ArturTaboada",
-      "id": "finalparte1arturtaboada",
-      "name": "FinalParte1ArturTaboada",
-      "origin": "native",
-      "lastModified": 1794693731668,
-      "title": "Reconstituição",
-      "tags": [
-        "AI",
-        "Claude",
-        "fracture",
-        "shape-matching",
-        "inverse-problem",
-        "geometry",
-        "generative",
-        "p5js"
-      ],
-      "collection": "projeto final/Artur Taboada Dios Carvalho/1",
-      "description": "# Reconstituição\n\nUm disco de vidro é atingido num ponto. Ele trinca, os cacos se afastam — e então o programa remonta o disco inteiro olhando **apenas para o formato das bordas quebradas**. A partir do momento em que os cacos se separam, quem remonta não sabe mais de onde veio nenhum deles: não recebe posição, não recebe rotação, não recebe vizinhança. Recebe um saco de contornos.\n\nA tese que o sketch quer tornar visível é esta: **a informação que permite remontar um objeto quebrado não está em lugar nenhum além da aspereza da fratura.** Uma superfície de ruptura frágil não é lisa — é rugosa, e a rugosidade é a *mesma* dos dois lados da quebra, porque os dois lados eram o mesmo lugar um instante antes. É por isso que um restaurador diz que dois cacos eram vizinhos sem nunca ter visto a peça inteira. Tirada a aspereza, não sobra nada: duas bordas lisas de mesmo comprimento são indistinguíveis.\n\nO disco tem uma borda lisa, que não é fratura, e ela está lá de propósito — é o contraexemplo dentro da própria peça. Nenhuma linha do programa fala em \"aro\" ou em \"borda original\"; mesmo assim ela nunca é usada para remontar nada, porque não tem o que dizer. Como isso acontece sozinho é a parte mais interessante do código, e está contada abaixo.\n\n## Como o sketch funciona\n\n**A quebra não é Voronoi.** Voronoi é o atalho de sempre e produz um padrão que não se parece com nada quebrado. O padrão aqui é o do impacto em placa frágil: trincas radiais partindo do ponto atingido e trincas circunferenciais ligando radiais vizinhas, com os anéis cada vez mais largos conforme se afastam — cacos miúdos perto da pancada, cacos grandes na periferia. É o desenho que qualquer um reconhece num para-brisa. Algumas trincas circunferenciais não vão até o fim, e onde elas falham dois cacos saem grudados num só; é o que tira a regularidade do leque.\n\n**A aspereza é auto-afim.** Cada trinca é uma soma de harmônicos com amplitude caindo com a frequência segundo um expoente, que é o jeito usual de escrever uma curva auto-afim. Em fratura frágil esse expoente ronda 0,8, medido assim em vidro, metal e rocha. Vale registrar que o número de harmônicos foi decidido pela aparência e confirmado pela medição: com poucos, o primeiro domina e a trinca serpenteia feito rio — na tela virava peça de quebra-cabeça, não vidro partido. Com muitos, o desenho fica certo **e** o casamento fica mais fácil, porque a informação que identifica uma borda está no número de ondulações independentes, não no tamanho delas.\n\n**O desgaste existe para o problema não ser de brincadeira.** Depois de separado, cada caco é amassado por conta própria. Sem isso, dois cacos vizinhos teriam a borda idêntica ao bit e o casamento seria exato — o que não acontece com nada que se quebra de verdade.\n\n**O que o solucionador recebe** é uma lista de polilinhas fechadas, em ordem sorteada, cada uma centrada no próprio centroide e girada por um ângulo aleatório. A linha que faz essa entrega está escrita de propósito para ser auditável: `resolver(sacola.contornos)`, e nada mais atravessa.\n\n**Como ele trabalha**, em cinco passos:\n\n1. Reamostra cada contorno a passo constante e guarda, em cada ponto, quanto a tangente girou desde ali — um número que não muda se o caco for girado ou arrastado.\n2. **Peneira:** para cada par de cacos, procura trechos em que esse giro acumulado corre junto nos dois, um deles lido ao contrário.\n3. **Confere:** em cada trecho candidato, acha por mínimos quadrados o movimento rígido que põe uma borda sobre a outra e mede o que sobra, em pixels. Depois estica o trecho pelas pontas até as duas bordas se afastarem.\n4. **Desambigua:** trechos rivais pela mesma beirada se anulam, a não ser que um seja bem mais longo que os outros.\n5. **Monta:** aceita os pares do mais longo para o mais curto, sem fechar ciclo, e percorre a árvore encaixando um caco de cada vez.\n\n**Não existe etapa de achar cantos**, e o passo 3 explica por quê: o canto aparece sozinho, como a posição em que duas bordas param de concordar. Procurá-lo antes seria procurar o que já vem de brinde — e, como a seção sobre IA conta, também não funciona.\n\n**A busca acontece na tela, aos poucos.** Resolver a quebra inteira de uma vez levava um quarto de segundo aqui e bem mais numa máquina lenta, e isso aparecia como uma tela branca no começo: o navegador não desenha quadro nenhum enquanto uma função não devolve. A varredura passou a ser feita alguns pares por quadro, com o ritmo calculado para a quebra inteira caber em cerca de duzentos quadros, qualquer que seja o número de cacos. O arranque caiu de 250 ms para menos de 20 ms — um quadro.\n\nNão foi só conserto de desempenho, e o ganho maior é outro: a busca é a parte mais interessante do programa e estava acontecendo escondida. Agora ela é a terceira fase. Um fio liga o par de cacos que está sendo comparado naquele instante, e cada trecho dado por coincidente pisca em azul e some em menos de um segundo. São as **tentativas** — por volta de oitenta e cinco delas numa quebra típica, contra cerca de vinte que sobrevivem às peneiras. O contraste entre os muitos piscas azuis e os poucos fios dourados que ficam no encaixe é a melhor explicação que achei do que o programa faz.\n\n**O aro cai fora no passo 4.** Um trecho áspero de fratura casa com um caco só, o que estava do outro lado. Um trecho liso casa com todo mundo que também tenha um trecho liso, porque não tem o que os distinga. Jogar fora os trechos reivindicados por vários parceiros elimina a borda original sem jamais mencioná-la.\n\n## O que foi medido\n\nVinte e cinco quebras seguidas, em navegador, somando 522 cacos:\n\n| | |\n|---|---|\n| cacos por quebra | 21,1 em média |\n| cacos devolvidos ao lugar certo | 526 de 528 — **99,6%** |\n| quebras remontadas por inteiro | 23 de 25 |\n| pior quebra isolada | 95% dos cacos recuperados |\n| pares de vizinhança aceitos | 501 |\n| pares aceitos que estavam **errados** | **nenhum** |\n| erro de posição depois de alinhar | 0,95 px |\n| tempo para resolver uma quebra | 262 ms, repartidos por ~200 quadros |\n| tempo do arranque, antes do primeiro quadro | cerca de 11 ms |\n\nNenhum falso positivo em 501 decisões é o número de que mais me orgulho, e ele não veio de sorte: veio de exigir que cada casamento passasse por três provas independentes — o giro acumulado, a distância em pixels e a unicidade.\n\n## O que não volta\n\nQuase tudo volta: em 25 quebras, 23 fecharam completas. O caco que sobra, quando sobra, é sempre do mesmo tipo — um dos miúdos do centro, pulverizados pela pancada. Isso não é defeito, é consequência direta da tese. Uma borda curta carrega poucas ondulações, e poucas ondulações não bastam para identificar ninguém. É exatamente o que acontece numa bancada de restauro, onde a caixinha de lascas sem destino fica para sempre ao lado da peça remontada.\n\nE o disco volta a ficar inteiro **torto**. Encaixe é informação relativa: os cacos sabem quem era vizinho de quem e não sabem que lado era para cima. Medindo o giro entre a reconstituição e a verdade nas 25 quebras, ele cai em qualquer lugar do círculo — 77°, −73°, −126°, 175°, −36°… A inclinação com que a peça termina não é um erro do programa: é a parte da pergunta que não tem resposta.\n\n## Inspiração\n\nA referência direta é a bancada de restauro arqueológico, onde a reconstituição de uma peça é feita por tentativa sobre o formato das fraturas, e onde a regra de ouro é que a quebra é a assinatura. A segunda é o *kintsugi*, pela ideia de que a linha da quebra pode ser o que há de mais informativo numa peça, em vez do que se esconde — daí os trechos casados acenderem em dourado no momento do encaixe, e só então.\n\n## O que vem nas próximas entregas\n\n**Etapa 2 — tornar o problema difícil de verdade.** Hoje a montagem é uma árvore: pares que fechariam ciclo são recusados, o que joga fora justamente a informação mais forte que existe. Se A encaixa em B, B em C e C em A, os três giros têm de somar zero, e um casamento falso quase nunca passa nesse teste. Com coerência de ciclos dá para (a) aceitar evidências fracas que hoje são descartadas, recuperando os cacos miúdos do centro, e (b) misturar na mesa os cacos de **dois** discos diferentes e tirar de letra, que é o problema real do arqueólogo. Junto vêm: peças faltando de propósito, a pancada no lugar em que o usuário clicar e com a força que ele der, e materiais diferentes — vidro temperado se estilhaça em grãos quase iguais, cerâmica racha em radiais longas, gelo lasca em conchas.\n\n**Etapa 3 — sair do plano e fechar o argumento.** A remontagem passa a ser de uma casca fina curva, quebrada em três dimensões: as bordas viram curvas no espaço, o casamento passa a comparar torção além de curvatura, e o encaixe vira um movimento rígido de seis graus de liberdade. E, se couber, a conclusão natural do tema: **inferir o caco que falta**. Fechada a remontagem, o buraco que sobra tem um contorno conhecido, e dele se pode deduzir a forma exata da peça perdida — que é literalmente o que um restaurador faz quando modela a reposição. Essa peça inferida seria exportável.\n\n## Sobre o uso de IA\n\nO artefato foi desenvolvido com auxílio do Claude (AI), a partir da minha escolha de tema e de muitas rodadas de medição em navegador. Este projeto foi, de longe, o que mais exigiu derrubar ideias por medição, e vale registrar quatro:\n\n**Achar cantos não funciona.** A primeira versão cortava cada contorno em arestas pelos cantos, para comparar aresta com aresta. Medindo o ângulo em cada canto verdadeiro: a mediana é 88°, ótima — mas os mais fracos viram 5°, enquanto a aspereza no meio de uma trinca chega a virar 42°. As duas populações se sobrepõem e não existe limiar que as separe. O método inteiro foi para o lixo.\n\n**Curvatura é ruidosa demais.** A segunda versão comparava curvatura ponto a ponto. As duas reamostragens caem em pontos ligeiramente diferentes da mesma borda, e só essa defasagem já produz uma discordância do tamanho do sinal — havia pares de vizinhos verdadeiros cuja corrida dava zero. A troca pelo giro *acumulado* resolveu: é uma soma em vez de uma diferença, e somar alisa o ruído em vez de amplificá-lo.\n\n**O aro encaixa mesmo, e isso não é bug.** A corrida falsa mais longa ficava inteira sobre a borda do disco — o raio dos seus pontos variava entre 228 e 230 num disco de 231 — com resíduo de 1,3 px, igual ao de um encaixe verdadeiro. Levei um tempo tentando consertar uma coisa que estava certa: duas partes do mesmo círculo *encaixam*, porque um círculo girado sobre si próprio continua sendo ele. O que falta ao aro não é semelhança, é informação, e isso exigiu um critério de natureza diferente — o da unicidade.\n\n**Quase acertei e estava errado, duas vezes seguidas.** Devolver só a corrida mais longa de cada par parecia óbvio; nos pares que eram *mesmo* vizinhos, a mais longa costumava ser a do aro, e o trecho de fratura, que é o que presta, ficava de fora. E a primeira versão da desambiguação derrubava as duas reivindicações rivais, o que fazia uma corrida falsa encostada numa verdadeira levar a verdadeira junto: sobravam sete de oitenta. As duas só apareceram porque eu estava contando quantos pares aceitos eram *de fato* vizinhos, e não só olhando se a tela ficava bonita.\n\nPor fim, duas correções de desempenho, que acabaram mudando o trabalho. A varredura de todo ponto contra todo ponto levava 2.150 ms por quebra. Indexando os pontos por uma etiqueta — quanto a tangente gira nos dezesseis passos seguintes —, cada ponto passa a ser comparado só com os poucos de etiqueta parecida, e o tempo caiu para 230 ms, sem perder um único casamento. Mesmo assim, 230 ms gastos de uma vez só travam o navegador, e o sintoma era uma tela branca ao apertar \"Run\". Reparti a varredura em alguns pares por quadro — e, ao fazer isso, percebi que estava escondendo justamente o que havia de mais interessante para quem assiste. A busca virou uma fase visível, que é hoje o trecho mais longo do ciclo.\n\n## Autor\n\nArtur Taboada Dios Carvalho\n\n## Como visualizar este projeto\n\n**Usando o ambiente online (p5front)**\n\n1. Acesse o ambiente de desenvolvimento utilizado na disciplina: [https://esperanc.github.io/p5front/](https://esperanc.github.io/p5front/).\n2. Copie todo o conteúdo do arquivo `sketch.js` deste zip e cole na área de edição de código do site.\n3. O resultado será renderizado na tela de visualização após o botão \"Run\" ser clicado. Cada ciclo leva cerca de dez segundos e tem seis tempos: o disco inteiro; a trinca correndo a partir do ponto atingido; os cacos se afastando; **a busca**, em que um fio liga o par que está sendo comparado e cada trecho tentado pisca em azul; a remontagem, com os trechos que sobreviveram acendendo em dourado; e o repouso. Vale esperar o ciclo todo pelo menos uma vez, e vale olhar com atenção a quarta parte, que é onde o programa decide tudo. Cada clique na tela — ou a tecla `R` — atinge um disco novo.\n\n### Controles\n\n| tecla / gesto | ação |\n|---|---|\n| clique ou `R` | atinge outro disco |\n| `espaço` | pausa |\n| `A` | avança para a próxima fase |\n| `E` | acende ou apaga os trechos casados |\n| `D` | mostra a conferência: quantos cacos voltaram ao lugar, quantos pares foram aceitos e quantos estavam certos |\n| `S` | salva a imagem num PNG |\n\nNenhuma biblioteca externa além do p5.js é necessária, e o sketch não carrega nenhum arquivo: toda a geometria nasce em código.",
-      "hasThumb": true,
-      "files": [
-        "index.html",
-        "sketch.js",
-        "style.css",
-        "thumbnail.png",
-        "README.md"
       ]
     },
     {

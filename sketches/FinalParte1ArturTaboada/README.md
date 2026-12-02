@@ -1,7 +1,7 @@
 ---
 title: Reconstituição
 tags: [AI, Claude, fracture, shape-matching, inverse-problem, geometry, generative, p5js]
-collection: projeto final/Artur Taboada Dios Carvalho/1
+collection: projeto final/ARTUR TABOADA DIOS CARVALHO/1
 ---
 
 # Reconstituição

@@ -1,7 +1,7 @@
 ---
 title: Jardim Encantado
 tags: [garden, music, abc music, AI]
-collection: Trabalho final/Taísa Evangelista de Oliveira Martello/3
+collection: projeto final/Taísa Evangelista de Oliveira Martello/3
 ---
 
 # O Jardim

@@ -1,7 +1,7 @@
 ---
 title: O planeta entre visitas
 tags: [AI, ChatGPT, p5.js, WEBGL, programação criativa, memória, tempo, interação, constelação]
-collection: projeto final/HENRIQUE KEZEN VIEIRA HARDMAN LEITE/3
+collection: projeto final/Henrique Kezen V. H. Leite/3
 ---
 
 # O planeta entre visitas

@@ -1,7 +1,7 @@
 ---
 title: Ata das Coisas que Não Houve - O direito de não apagar
 tags: [AI, ChatGPT, generative-art, interactive, simulation, emergence, genealogy, sound, memoria, algorithmic-archive]
-collection: projeto final/PAULO VITOR COUTO DOEDERLEIN/3
+collection: projeto final/Paulo Vitor Couto Doederlein/3
 ---
 
 # Ata das Coisas que Não Houve
